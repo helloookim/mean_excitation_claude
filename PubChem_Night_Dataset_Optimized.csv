@@ -1,0 +1,953 @@
+CID,Name,Formula,Density
+33,2-chloroacetaldehyde,C2H3ClO,1.19
+135,4-hydroxybenzoic acid,C7H6O3,1.46
+174,"ethane-1,2-diol",C2H6O2,1.1135
+176,acetic acid,C2H4O2,1.0446
+177,acetaldehyde,C2H4O,0.7834
+179,3-hydroxybutan-2-one,C4H8O2,0.9972
+180,propan-2-one,C3H6O,0.7845
+241,benzene,C6H6,0.8756
+243,benzoic acid,C7H6O2,1.2659
+244,phenylmethanol,C7H8O,1.0419
+261,butanal,C4H8O,0.8016
+273,"pentane-1,5-diamine",C5H14N2,0.873
+299,"1,2,3,4,6,7,8,9,10,10-decachloropentacyclo[5.3.0.02,6.03,9.04,8]decan-5-one",C10Cl10O,1.64
+300,2-chloroacetic acid,C2H3ClO2,1.4043
+311,"2-hydroxypropane-1,2,3-tricarboxylic acid",C6H8O7,1.665
+338,2-hydroxybenzoic acid,C7H6O3,1.443
+356,octane,C8H18,0.6986
+398,2-nitropropane,C3H7NO2,0.9821
+403,4-aminophenol,C6H7NO,1.29
+454,octanal,C8H16O,0.8211
+460,2-methoxyphenol,C7H8O2,1.1287
+527,propanal,C3H6O,0.8657
+612,2-hydroxypropanoic acid,C3H6O3,1.206
+674,N-methylmethanamine,C2H7N,0.6804
+700,2-aminoethanol,C2H7NO,1.018
+702,ethanol,C2H6O,0.7893
+712,formaldehyde,CH2O,0.815
+750,2-aminoacetic acid,C2H5NO2,1.161
+753,"propane-1,2,3-triol",C3H8O3,1.2613
+768,formonitrile,CHN,0.6875
+784,hydrogen peroxide,H2O2,1.44
+785,"benzene-1,4-diol",C6H6O2,1.33
+867,propanedioic acid,C3H4O4,1.619
+936,pyridine-3-carboxamide,C6H6N2O,1.4
+938,pyridine-3-carboxylic acid,C6H5NO2,1.473
+944,nitric acid,HNO3,1.5129
+947,molecular nitrogen,N2,0.311
+949,"N,N-dimethylaniline",C8H11N,0.9537
+957,octan-1-ol,C8H18O,0.8262
+962,oxidane,H2O,0.995
+977,molecular oxygen,O2,1.14
+980,4-nitrophenol,C6H5NO3,1.479
+985,hexadecanoic acid,C16H32O2,0.8527
+992,"2,3,4,5,6-pentachlorophenol",C6HCl5O,1.978
+996,phenol,C6H6O,1.071
+1001,2-phenylethanamine,C8H11N,0.964
+1017,phthalic acid,C8H6O4,1.593
+1030,"propane-1,2-diol",C3H8O2,1.0361
+1032,propanoic acid,C3H6O2,0.993
+1045,"butane-1,4-diamine",C4H12N2,0.877
+1057,"benzene-1,2,3-triol",C6H6O3,1.453
+1068,methylsulfanylmethane,C2H6S,0.8483
+1118,sulfuric acid,H2O4S,1.8302
+1123,2-aminoethanesulfonic acid,C2H7NO3S,1.7
+1133,2-sulfanylacetic acid,C2H4O2S,1.3253
+1140,toluene,C7H8,0.8623
+1483,"2,4,6-tribromophenol",C6H3Br3O,2.55
+1493,"2,4-dinitrophenol",C6H4N2O5,1.683
+1674,"3-methyl-1,2-dihydrobenzo[j]aceanthrylene",C21H16,1.28
+1732,4-chloro-3-methylphenol,C7H7ClO,1.37
+1752,4-nonylphenol,C15H24O,0.95
+1983,N-(4-hydroxyphenyl)acetamide,C8H9NO2,1.293
+1988,2-chloro-N-(ethoxymethyl)-N-(2-ethyl-6-methylphenyl)acetamide,C14H20ClNO2,1.136
+2256,"6-chloro-4-N-ethyl-2-N-propan-2-yl-1,3,5-triazine-2,4-diamine",C8H14ClN5,1.23
+2266,nonanedioic acid,C9H16O4,1.225
+2268,"3-(dimethoxyphosphinothioylsulfanylmethyl)-1,2,3-benzotriazin-4-one",C10H12N3O3PS2,1.44
+2314,"(2,2-dimethyl-1,3-benzodioxol-4-yl) N-methylcarbamate",C11H13NO4,1.25
+2345,benzyl benzoate,C14H12O2,1.1121
+2347,"2-O-benzyl 1-O-butyl benzene-1,2-dicarboxylate",C19H20O4,1.119
+2365,oxetan-2-one,C3H4O2,1.1
+2566,"(2,2-dimethyl-3H-1-benzofuran-7-yl) N-methylcarbamate",C12H15NO3,1.18
+2723,"4-chloro-3,5-dimethylphenol",C8H9ClO,0.89
+2758,"1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane",C10H18O,0.9267
+2871,3-chloro-7-diethoxyphosphinothioyloxy-4-methylchromen-2-one,C14H16ClO5PS,1.474
+2912,"[cyano-(3-phenoxyphenyl)methyl] 3-(2,2-dichloroethenyl)-2,2-dimethylcyclopropane-1-carboxylate",C22H19Cl2NO3,1.25
+3007,1-phenylpropan-2-amine,C9H13N,0.936
+3024,dibromomethane,CH2Br2,2.4969
+3030,"3,6-dichloro-2-methoxybenzoic acid",C8H6Cl2O3,1.57
+3039,"2,2-dichloroethenyl dimethyl phosphate",C4H7Cl2O4P,1.415
+3102,diphenylmethanone,C13H10O,1.111
+3121,2-propylpentanoic acid,C8H16O2,0.904
+3226,"2-chloro-1-(difluoromethoxy)-1,1,2-trifluoroethane",C3H2ClF5O,1.5121
+3289,1-[ethoxy(propylsulfanyl)phosphoryl]sulfanylpropane,C8H19O2PS2,1.094
+3314,2-methoxy-4-prop-2-enylphenol,C10H12O2,1.0652
+3444,"1-[[4-bromo-2-(2,4-dichlorophenyl)oxolan-2-yl]methyl]-1,2,4-triazole",C13H12BrCl2N3O,1.72
+3639,"6-chloro-1,1-dioxo-3,4-dihydro-2H-1lambda6,2,4-benzothiadiazine-7-sulfonamide",C7H8ClN3O4S2,1.693
+3893,dodecanoic acid,C12H24O2,0.8679
+4004,diethyl 2-dimethoxyphosphinothioylsulfanylbutanedioate,C10H19O6PS2,1.2076
+4046,"[2,8-bis(trifluoromethyl)quinolin-4-yl]-piperidin-2-ylmethanol",C17H16F6N2O,1.432
+4096,[amino(methylsulfanyl)phosphoryl]oxymethane,C2H8NO2PS,1.27
+4101,"1,3,5,7-tetrazatricyclo[3.3.1.13,7]decane",C6H12N4,1.3394
+4115,"1-methoxy-4-[2,2,2-trichloro-1-(4-methoxyphenyl)ethyl]benzene",C16H15Cl3O2,1.41
+4130,dimethoxy-(4-nitrophenoxy)-sulfanylidene-lambda5-phosphane,C8H10NO5PS,1.358
+4169,2-chloro-N-(2-ethyl-6-methylphenyl)-N-(1-methoxypropan-2-yl)acetamide,C15H22ClNO2,1.12
+4284,"N,N-diethyl-3-methylbenzamide",C12H17NO,0.996
+4618,1-dimethoxyphosphorylsulfanyl-2-ethylsulfinylethane,C6H15O4PS2,1.289
+4680,"1-[(3,4-dimethoxyphenyl)methyl]-6,7-dimethoxyisoquinoline",C20H21NO4,1.337
+4685,"1,4-dichlorobenzene",C6H4Cl2,1.2475
+4790,diethoxy-(ethylsulfanylmethylsulfanyl)-sulfanylidene-lambda5-phosphane,C7H17O2PS3,1.167
+4793,"6-chloro-3-(diethoxyphosphinothioylsulfanylmethyl)-1,3-benzoxazol-2-one",C12H15ClNO4PS2,1.338
+4837,piperazine,C4H10N2,1.1
+4873,potassium chloride,ClK,1.988
+4875,potassium iodide,IK,3.12
+4929,"6-methylsulfanyl-2-N,4-N-di(propan-2-yl)-1,3,5-triazine-2,4-diamine",C10H19N5S,1.157
+4931,2-chloro-N-phenyl-N-propan-2-ylacetamide,C11H14ClNO,1.242
+4933,"N-(3,4-dichlorophenyl)propanamide",C9H9Cl2NO,1.25
+4937,"6-chloro-2-N,4-N-di(propan-2-yl)-1,3,5-triazine-2,4-diamine",C9H16ClN5,1.162
+4943,"2,6-di(propan-2-yl)phenol",C12H18O,0.955
+5054,"benzene-1,3-diol",C6H6O2,1.278
+5099,"3-(3,4-dihydroxyphenyl)-2-[3-(3,4-dihydroxyphenyl)prop-2-enoyloxy]propanoic acid",C18H16O8,1.547
+5143,"1,1-dioxo-1,2-benzothiazol-3-one",C7H5NO3S,0.828
+5144,"5-prop-2-enyl-1,3-benzodioxole",C10H10O2,1.1
+5234,sodium chloride,ClNa,1.549
+5237,2-fluoroacetic acid,C2H3FO2,1.3693
+5281,octadecanoic acid,C18H36O2,0.9408
+5327,"4-amino-N-(4,6-dimethylpyrimidin-2-yl)benzenesulfonamide",C12H14N4O2S,1.4655
+5392,[4-(4-dimethoxyphosphinothioyloxyphenyl)sulfanylphenoxy]-dimethoxy-sulfanylidene-lambda5-phosphane,C16H20O6P2S3,1.3
+5429,"3,7-dimethylpurine-2,6-dione",C7H8N4O2,1.522
+5447,2-(2-hydroxyethylsulfanyl)ethanol,C4H10O2S,1.1793
+5455,"dimethylcarbamothioylsulfanyl N,N-dimethylcarbamodithioate",C6H12N2S4,1.3
+5505,1-butyl-3-(4-methylphenyl)sulfonylurea,C12H18N2O3S,1.245
+5541,"2,3-diacetyloxypropyl acetate",C9H14O6,1.1583
+5543,"S-(2,3,3-trichloroprop-2-enyl) N,N-di(propan-2-yl)carbamothioate",C10H16Cl3NOS,1.273
+5558,bromoform,CHBr3,2.8788
+5756,"(8R,9S,13S,14S,16R,17R)-13-methyl-6,7,8,9,11,12,14,15,16,17-decahydrocyclopenta[a]phenanthrene-3,16,17-triol",C18H24O3,1.27
+5780,"(2R,3R,4R,5S)-hexane-1,2,3,4,5,6-hexol",C6H14O6,1.489
+5801,2-aminophenol,C6H7NO,1.328
+5826,(2S)-1-phenylpropan-2-amine,C9H13N,0.949
+5853,"2,2,2-trichloro-1-dimethoxyphosphorylethanol",C4H8Cl3O4P,1.73
+5870,"(8R,9S,13S,14S)-3-hydroxy-13-methyl-7,8,9,11,12,14,15,16-octahydro-6H-cyclopenta[a]phenanthren-17-one",C18H22O2,1.236
+5889,"naphtho[1,2-b]phenanthrene",C22H14,1.282
+5943,tetrachloromethane,CCl4,1.594
+5950,(2S)-2-aminopropanoic acid,C3H7NO2,1.432
+5951,(2S)-2-amino-3-hydroxypropanoic acid,C3H7NO3,1.6
+5961,"(2S)-2,5-diamino-5-oxopentanoic acid",C5H10N2O3,1.364
+5971,3-isothiocyanatoprop-1-ene,C4H5NS,1.0126
+5988,"(2R,3R,4S,5S,6R)-2-[(2S,3S,4S,5R)-3,4-dihydroxy-2,5-bis(hydroxymethyl)oxolan-2-yl]oxy-6-(hydroxymethyl)oxane-3,4,5-triol",C12H22O11,1.5805
+5994,"(8S,9S,10R,13S,14S,17S)-17-acetyl-10,13-dimethyl-1,2,6,7,8,9,11,12,14,15,16,17-dodecahydrocyclopenta[a]phenanthren-3-one",C21H30O2,1.166
+6106,(2S)-2-amino-4-methylpentanoic acid,C6H13NO2,1.293
+6128,"(8R,9S,10R,13S,14S)-10,13-dimethyl-2,6,7,8,9,11,12,14,15,16-decahydro-1H-cyclopenta[a]phenanthrene-3,17-dione",C19H26O2,1.18
+6129,naphthalen-1-yl N-methylcarbamate,C12H11NO2,1.228
+6163,diethyl sulfate,C4H10O4S,1.172
+6184,hexanal,C6H12O,0.8335
+6212,chloroform,CHCl3,1.4788
+6264,"1-fluoro-2,4-dinitrobenzene",C6H3FN2O4,1.4718
+6267,"(2S)-2,4-diamino-4-oxobutanoic acid",C4H8N2O3,1.543
+6278,"1,1,1-trichloroethane",C2H3Cl3,1.232
+6287,(2S)-2-amino-3-methylbutanoic acid,C5H11NO2,1.23
+6323,bromomethane,CH3Br,1.6755
+6325,ethene,C2H4,50.5678
+6326,acetylene,C2H2,0.377
+6327,chloromethane,CH3Cl,0.911
+6329,methanamine,CH5N,0.6624
+6332,bromoethane,C2H5Br,1.4604
+6333,bromo(chloro)methane,CH2BrCl,1.9344
+6338,chloroethene,C2H3Cl,0.9106
+6339,fluoroethene,C2H3F,0.775
+6341,ethanamine,C2H7N,0.689
+6345,difluoromethane,CH2F2,1.2139
+6348,methanedithione,CS2,1.2632
+6360,2-methylpropane,C4H10,0.55092
+6367,acetyl chloride,C2H3ClO,1.1051
+6369,"1,1-difluoroethene",C2H2F2,0.617
+6370,dichloro(fluoro)methane,CHCl2F,1.405
+6371,carbonyl dichloride,CCl2O,0.52
+6373,fluoroform,CHF3,0.673
+6374,iodoform,CHI3,4.008
+6375,nitromethane,CH3NO2,1.1371
+6384,bromo(trifluoro)methane,CBrF3,1.58
+6386,2-methylpropan-2-ol,C4H10O,0.7886
+6389,trichloro(fluoro)methane,CCl3F,1.476
+6392,chloro(trifluoro)methane,CClF3,0.581
+6393,tetrafluoromethane,CF4,3.034
+6394,tetramethylplumbane,C4H12Pb,1.995
+6395,methanesulfonic acid,CH4O3S,1.4812
+6396,tetramethylsilane,C4H12Si,0.641
+6398,dichloro(dimethyl)silane,C2H6Cl2Si,1.064
+6401,"1,2-dibromo-1,1-dichloroethane",C2H2Br2Cl2,2.135
+6403,"2,2-dimethylbutane",C6H14,0.6444
+6408,"2-chloro-1,1,1-trifluoroethane",C2H2ClF3,1.389
+6410,2-hydroperoxy-2-methylpropane,C4H10O2,0.896
+6413,trichloro(ethenyl)silane,C2H3Cl3Si,1.2426
+6426,"1,1,1,2-tetrachloro-2,2-difluoroethane",C2Cl4F2,1.649
+6427,"1,1,2,2-tetrachloro-1,2-difluoroethane",C2Cl4F2,1.6447
+6428,"1,1,2-trichloro-1,2,2-trifluoroethane",C2Cl3F3,1.5635
+6429,"1,2-dichloro-1,1,2,2-tetrafluoroethane",C2Cl2F4,1.455
+6430,"1-chloro-1,1,2,2,2-pentafluoroethane",C2ClF5,1.291
+6431,"1,1,1,2,2,2-hexafluoroethane",C2F6,1.59
+6492,"tricyclo[5.2.1.02,6]deca-3,8-diene",C10H12,0.9302
+6496,1-ethenylsulfonylethene,C4H6O2S,1.177
+6497,dimethyl sulfate,C2H6O4S,1.3322
+6500,[dimethylamino(ethoxy)phosphoryl]formonitrile,C5H11N2O2P,1.073
+6502,"2-(hydroxymethyl)-2-methylpropane-1,3-diol",C5H12O3,1.21
+6506,"triethyl 2-hydroxypropane-1,2,3-tricarboxylate",C12H20O7,1.1369
+6527,tris(2-methylphenyl) phosphate,C21H21O4P,1.1955
+6528,(4-methylphenyl) diphenyl phosphate,C19H17O4P,1.208
+6529,tris(4-methylphenyl) phosphate,C21H21O4P,1.247
+6535,triethyl phosphate,C6H15O4P,1.0695
+6540,tris(2-butoxyethyl) phosphate,C18H39O7P,1.02
+6549,"3,7-dimethylocta-1,6-dien-3-ol",C10H18O,0.87
+6553,"1,2-dibromopropane",C3H6Br2,1.9324
+6557,"2-methylbuta-1,3-diene",C5H8,0.679
+6560,2-methylpropan-1-ol,C4H10O,0.8018
+6571,1-chloropropan-2-one,C3H5ClO,1.15
+6573,"1,1-dichloropropane",C3H6Cl2,1.1321
+6577,2-chloroacetyl chloride,C2H2Cl2O,1.4202
+6581,prop-2-enoic acid,C3H4O2,1.0511
+6584,methyl acetate,C3H6O2,0.9342
+6585,ethaneperoxoic acid,C2H4O3,1.226
+6587,1-nitroethane,C2H5NO2,1.0448
+6591,"1,1,2,2-tetrachloroethane",C2H2Cl4,1.5953
+6594,"1-chloro-1,2,2-trifluoroethene",C2ClF3,1.54
+6597,"2,2-dichloroacetic acid",C2H2Cl2O2,1.5634
+6598,"N,N-dimethylcarbamoyl chloride",C3H6ClNO,1.168
+6616,"2,2-dimethyl-3-methylidenebicyclo[2.2.1]heptane",C10H16,0.839
+6626,4-(4-hydroxyphenyl)sulfonylphenol,C12H10O4S,1.3663
+6627,dichloro(diphenyl)silane,C12H10Cl2Si,1.204
+6629,2-hydroperoxypropan-2-ylbenzene,C9H12O2,1.03
+6658,methyl 2-methylprop-2-enoate,C5H8O2,0.9337
+6669,"1-(4-tert-butyl-2,6-dimethyl-3,5-dinitrophenyl)ethanone",C14H18N2O5,0.73
+6719,"2-(2,2-diphenylacetyl)indene-1,3-dione",C23H16O3,1.87
+6734,"1,2-dihydroacenaphthylene",C12H10,1.222
+6739,"1,2-dimethyl-3-nitrobenzene",C8H9NO2,1.1402
+6763,"phenanthrene-9,10-dione",C14H8O2,1.405
+6777,"dicyclohexyl benzene-1,2-dicarboxylate",C20H26O4,1.383
+6782,"bis(2-methylpropyl) benzene-1,2-dicarboxylate",C16H22O4,1.049
+6895,"1,2,3-trichlorobenzene",C6H3Cl3,1.4533
+6896,"2,6-dimethylaniline",C8H11N,0.9842
+6899,"2,6-dichlorophenol",C6H4Cl2O,1.653
+6914,"2,4,6-trichlorophenol",C6H3Cl3O,1.4901
+6947,2-nitrophenol,C6H5NO3,1.2942
+6953,"2-chloro-1,3,5-trinitrobenzene",C6H2ClN3O6,1.797
+6954,"2,4,6-trinitrophenol",C6H3N3O7,1.763
+6966,"furo[3,4-f][2]benzofuran-1,3,5,7-tetrone",C10H2O6,1.68
+6977,"1,4-dichloro-2-nitrobenzene",C6H3Cl2NO2,1.479
+6989,5-methyl-2-propan-2-ylphenol,C10H14O,0.9699
+6992,1-(bromomethyl)-2-methylbenzene,C8H9Br,1.381
+6996,2-chlorobenzaldehyde,C7H5ClO,1.2483
+6998,2-hydroxybenzaldehyde,C7H6O2,1.167
+7000,2-methoxyaniline,C7H9NO,1.0923
+7002,1-methylnaphthalene,C11H10,1.0202
+7017,2-phenylphenol,C12H10O,1.213
+7027,"(3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-one",C6H10O6,1.61
+7042,"benzene-1,2-dicarbonitrile",C8H4N2,1.238
+7048,1-methoxy-2-nitrobenzene,C7H7NO3,1.254
+7150,methyl benzoate,C8H8O2,1.0837
+7175,propyl 4-hydroxybenzoate,C10H12O3,1.287
+7198,"dimethyl cyclohexane-1,4-dicarboxylate",C10H16O4,1.097
+7220,2H-benzotriazole,C6H5N3,1.36
+7239,"1,2-dichlorobenzene",C6H4Cl2,1.3059
+7242,2-methylaniline,C7H9N,0.9984
+7244,2-bromophenol,C6H5BrO,1.4924
+7247,"1,2,4-trimethylbenzene",C9H12,0.8758
+7274,prop-2-enyl 2-methylprop-2-enoate,C7H10O2,0.9335
+7282,3-methylpentane,C6H14,0.66431
+7285,"1,2,3-trichloropropane",C3H5Cl3,1.3889
+7288,pentan-3-one,C5H10O,0.8098
+7292,N-butan-2-ylidenehydroxylamine,C4H9NO,0.9232
+7294,methyl prop-2-enoate,C4H6O2,0.9535
+7295,methyl 2-chloroacetate,C3H5ClO2,1.236
+7302,oxolan-2-one,C4H6O2,1.1296
+7305,"3-[fluoro(methyl)phosphoryl]oxy-2,2-dimethylbutane",C7H16FO2P,1.0222
+7321,"2,4-dinitroaniline",C6H5N3O4,1.615
+7343,ethyl 2-methylprop-2-enoate,C6H10O2,0.9135
+7352,2-methylpropyl 2-methylprop-2-enoate,C8H14O2,0.8858
+7354,butyl 2-methylprop-2-enoate,C8H14O2,0.8936
+7357,triethylborane,C6H15B,0.7
+7361,furan-2-ylmethanol,C5H6O2,1.1296
+7362,furan-2-carbaldehyde,C5H4O2,1.1594
+7372,trichloro(phenyl)silane,C6H5Cl3Si,1.321
+7393,4-tert-butylphenol,C10H14O,0.908
+7394,1-chloro-4-(trifluoromethyl)benzene,C7H4ClF3,1.334
+7407,prop-1-en-2-ylbenzene,C9H10,0.29
+7410,1-phenylethanone,C8H8O,1.0281
+7416,nitrobenzene,C6H5NO2,1.2037
+7463,1-methyl-4-propan-2-ylbenzene,C10H14,0.8573
+7471,"N,N,4-trimethylaniline",C9H13N,0.9366
+7472,"4-N,4-N-dimethylbenzene-1,4-diamine",C8H12N2,1.036
+7476,1-(4-methoxyphenyl)ethanone,C9H10O2,1.0818
+7477,4-methoxybenzoyl chloride,C8H7ClO2,1.261
+7500,ethylbenzene,C8H10,0.8626
+7501,styrene,C8H8,0.9016
+7503,chloromethylbenzene,C7H7Cl,1.1004
+7504,phenylmethanamine,C7H9N,0.9813
+7505,benzonitrile,C7H5N,1.0093
+7526,1-nitrosopiperidine,C5H10N2O,1.0631
+7529,1-ethenyl-3-methylbenzene,C9H10,0.9076
+7547,"1-(4-chlorophenyl)-3-(3,4-dichlorophenyl)urea",C13H9Cl3N2O,0.336
+7551,4-chlorobut-2-ynyl N-(3-chlorophenyl)carbamate,C11H9Cl2NO2,1.403
+7559,methyl 2-phenylacetate,C9H10O2,1.062
+7570,1-isocyanato-4-[(4-isocyanatophenyl)methyl]benzene,C15H10N2O2,1.197
+7577,4-[(4-aminophenyl)methyl]aniline,C13H14N2,1.07
+7583,phenoxybenzene,C12H10O,1.0661
+7590,ethyl 2-phenylacetate,C10H12O2,1.0333
+7592,3-oxo-N-phenylbutanamide,C10H11NO2,1.26
+7594,"1,2-diphenylguanidine",C13H13N3,1.13
+7612,"cyclopenta-1,3-diene",C5H6,0.8021
+7628,boric acid,BH3O3,1.5
+7636,2-ethylhexyl prop-2-enoate,C11H20O2,0.88
+7672,isocyanatobenzene,C7H5NO,1.0956
+7693,1-chloro-4-isocyanatobenzene,C7H4ClNO,1.25
+7705,butylbenzene,C10H14,0.8601
+7721,1-(bromomethyl)-4-methylbenzene,C8H9Br,1.324
+7725,4-methylbenzaldehyde,C8H8O,1.0194
+7753,4-methylhexan-2-amine,C7H17N,0.7655
+7757,methyl 3-oxobutanoate,C5H8O3,1.0762
+7758,butan-2-yl acetate,C6H12O2,0.8748
+7761,diethyl propanedioate,C7H12O4,1.0551
+7762,ethyl butanoate,C6H12O2,0.8735
+7764,ethyl 2-cyanoacetate,C5H7NO2,1.0654
+7767,2-[2-hydroxyethyl(methyl)amino]ethanol,C5H13NO2,1.043
+7794,"3,7-dimethyloct-6-enal",C10H18O,0.853
+7808,4-bromophenol,C6H5BrO,1.84
+7813,4-methylaniline,C7H9N,0.9619
+7834,2-ethyloxirane,C4H8O,0.8297
+7839,"1,2-dibromoethane",C2H4Br2,2.16832
+7842,3-bromoprop-1-yne,C3H3Br,1.579
+7843,butane,C4H10,0.573
+7844,but-1-ene,C4H8,0.588
+7845,"buta-1,3-diene",C4H6,0.6149
+7848,propane-1-thiol,C3H8S,0.843
+7856,2-chloroacetonitrile,C2H2ClN,1.193
+7860,oxaldehyde,C2H2O2,1.14
+7867,trichloro(prop-2-enyl)silane,C3H5Cl3Si,1.2011
+7870,"2-methylpentane-2,4-diol",C6H14O2,0.923
+7871,2-[fluoro(methyl)phosphoryl]oxypropane,C4H10FO2P,1.0887
+7881,dibutyl hydrogen phosphate,C8H19O4P,1.06
+7885,trichloro(pentyl)silane,C5H11Cl3Si,1.133
+7891,1-bromo-3-methylbutane,C5H11Br,1.21
+7892,2-methylpentane,C6H14,0.655
+7896,"butane-1,3-diol",C4H10O2,1.0053
+7897,3-hydroxybutanal,C4H8O2,1.103
+7902,2-(dimethylamino)ethanol,C4H11NO,0.8866
+7903,1-nitropropane,C3H7NO2,0.9961
+7909,4-methylpentan-2-one,C6H12O,0.7965
+7916,prop-1-en-2-yl acetate,C5H8O2,0.909
+7918,acetyl acetate,C4H6O3,1.082
+7924,"4-methyl-1,3-dioxolan-2-one",C4H6O3,1.2047
+7934,3-methylaniline,C7H9N,0.9889
+7959,4-methylpentan-2-yl acetate,C8H16O2,0.8805
+7963,4-methylpyridine,C6H7N,0.9548
+7964,chlorobenzene,C6H5Cl,1.1058
+7969,benzenethiol,C6H6S,1.0775
+7977,2-chloropyridine,C5H4ClN,1.205
+7997,propyl acetate,C5H10O2,0.882
+8001,"1,3-dibromopropane",C3H6Br2,1.9712
+8003,pentane,C5H12,0.6262
+8016,2-(methylamino)ethanol,C3H9NO,0.937
+8019,2-methoxyethanol,C3H8O2,0.9647
+8021,N-ethylethanamine,C4H11N,0.7056
+8022,isocyanatoethane,C3H5NO,0.9031
+8028,oxolane,C4H8O,0.8833
+8029,furan,C4H4O,0.9514
+8031,"2,5-dimethylhexane-2,5-diol",C8H18O2,0.898
+8034,5-methylhexan-2-one,C7H14O,0.888
+8038,2-methylpropyl acetate,C6H12O2,0.8712
+8042,propan-2-yl tetradecanoate,C17H34O2,0.8532
+8054,2-methoxyethyl acetate,C5H10O3,1.0074
+8058,hexane,C6H14,0.6606
+8062,butanedinitrile,C4H4N2,0.9867
+8063,pentanal,C5H10O,0.8095
+8064,"butane-1,4-diol",C4H10O2,1.0171
+8067,pentane-1-thiol,C5H12S,0.85
+8068,N-methylbutan-1-amine,C5H13N,0.7637
+8076,2-ethoxyethanol,C4H10O2,0.9253
+8102,hexan-1-amine,C6H15N,0.766
+8110,1-isocyanatobutane,C5H9NO,0.88
+8117,2-(2-hydroxyethoxy)ethanol,C4H10O3,1.1197
+8125,oct-1-ene,C8H16,0.7199
+8128,hexanedinitrile,C6H8N2,0.9676
+8130,heptanal,C7H14O,0.82162
+8134,2-(2-methoxyethoxy)ethanol,C5H12O3,1.035
+8141,nonane,C9H20,0.7176
+8157,trichloro(octadecyl)silane,C18H37Cl3Si,0.984
+8158,nonanoic acid,C9H18O2,0.9052
+8165,2-(2-ethoxyethoxy)ethyl acetate,C8H16O4,1.0096
+8174,decan-1-ol,C10H22O,0.8297
+8175,decanal,C10H20O,0.83
+8177,2-(2-butoxyethoxy)ethanol,C8H18O3,0.9553
+8182,dodecane,C12H26,0.7495
+8183,dodec-1-ene,C12H24,0.7584
+8200,2-[2-[2-(2-hydroxyethoxy)ethoxy]ethoxy]ethanol,C8H18O5,1.1285
+8209,tetradecan-1-ol,C14H30O,0.8236
+8222,icosane,C20H42,0.7886
+8260,trichloro(ethyl)silane,C2H5Cl3Si,1.2373
+8289,triphenyl phosphate,C18H15O4P,1.2055
+8294,"3,7-dimethylocta-1,6-dien-3-yl acetate",C12H20O2,0.895
+8295,tris(2-chloroethyl) phosphate,C6H12Cl3O4P,1.39
+8301,"1,1,2,2-tetrafluoroethene",C2F4,1.519
+8304,tripropan-2-yl phosphite,C9H21O3P,0.9063
+8343,"bis(2-ethylhexyl) benzene-1,2-dicarboxylate",C24H38O4,0.981
+8368,"1,3-dichloro-2-methylbenzene",C7H6Cl2,1.254
+8379,"ditridecyl benzene-1,2-dicarboxylate",C34H58O4,0.952
+8404,"1,2,3,4-tetrahydronaphthalene",C10H12,0.9702
+8413,4-(4-amino-3-methylphenyl)-2-methylaniline,C14H16N2,1.234
+8441,"dimethyl benzene-1,4-dicarboxylate",C10H10O4,1.075
+8461,"1-methyl-2,4-dinitrobenzene",C7H6N2O4,1.521
+8470,trimethyl borate,C3H9BO3,0.915
+8471,"N,N-diethylethanamine",C6H15N,0.7275
+8472,trimethyl phosphite,C3H9O3P,1.0518
+8490,"1,3,5-trinitro-1,3,5-triazinane",C3H6N6O6,1.82
+8569,(2-hydroxy-4-methoxyphenyl)-(2-hydroxyphenyl)methanone,C14H12O4,1.39
+8571,"bis(2,4-dihydroxyphenyl)methanone",C13H10O5,1.21
+8606,"2-(trichloromethylsulfanyl)-3a,4,7,7a-tetrahydroisoindole-1,3-dione",C9H8Cl3NO2S,1.74
+8635,methyl 2-aminobenzoate,C8H9NO2,1.1682
+8640,naphthalen-1-amine,C10H9N,1.114
+8663,naphthalen-2-ol,C10H8O,1.28
+8680,butan-2-ylbenzene,C10H14,0.858
+8697,2-ethylhexanoic acid,C8H16O2,0.9031
+8711,methyl 2-cyanoprop-2-enoate,C5H5NO2,1.1012
+8735,"2,4-di(nonyl)phenol",C24H42O,0.912
+8738,butyl 2-hydroxypropanoate,C7H14O3,0.9744
+8769,2-[ethyl(2-hydroxyethyl)amino]ethanol,C6H15NO2,1.0135
+8783,tris(2-chloroethyl) phosphite,C6H12Cl3O3P,1.3443
+8795,2-piperazin-1-ylethanamine,C6H15N3,0.985
+8814,"4-(2,4,4-trimethylpentan-2-yl)phenol",C14H22O,0.89
+8815,1-methoxy-4-prop-2-enylbenzene,C10H12O,0.965
+8821,ethyl prop-2-enoate,C5H8O2,0.9234
+8831,bis(2-methylpropyl) hexanedioate,C14H26O4,0.9534
+8842,"3,7-dimethyloct-6-en-1-ol",C10H20O,0.855
+8846,butyl prop-2-enoate,C7H12O2,0.8898
+8850,trichloro(propyl)silane,C3H7Cl3Si,1.195
+8853,bis[[dimethyl(trimethylsilyloxy)silyl]oxy]-dimethylsilane,C12H36O4Si5,0.8755
+8857,ethyl acetate,C4H8O2,0.9003
+8900,heptane,C7H16,0.6795
+8906,dodecyl 2-methylprop-2-enoate,C16H30O2,0.868
+8907,propan-2-yl hexadecanoate,C19H38O2,0.852
+8908,hexyl acetate,C8H16O2,0.8779
+8923,2-[2-(2-butoxyethoxy)ethoxy]ethanol,C10H22O4,0.989
+8929,sodium cyanide,CNNa,1.595
+8947,disodium;methyl-dioxido-oxo-lambda5-arsane,CH3AsNa2O3,1.04
+9006,dichloro-methyl-phenylsilane,C7H8Cl2Si,1.1866
+9117,"hexacyclo[12.8.0.02,11.03,8.04,21.017,22]docosa-1(14),2(11),3(8),4,6,9,12,15,17(22),18,20-undecaene",C22H12,1.3
+9119,"hexacyclo[10.10.2.02,7.08,24.015,23.017,22]tetracosa-1(23),2,4,6,8,10,12(24),13,15,17,19,21-dodecaene",C24H14,1.28
+9135,"pentacyclo[12.8.0.02,11.03,8.015,20]docosa-1(14),2(11),3,5,7,9,12,15,17,19,21-undecaene",C22H14,1.232
+9140,"pentacyclo[12.8.0.02,7.08,13.015,20]docosa-1(14),2,4,6,8,10,12,15,17,19,21-undecaene",C22H14,1.232
+9144,"pentacyclo[8.8.0.02,7.03,17.013,18]octadeca-1(10),2(7),3,5,8,11,13(18),14,16-nonaene",C18H10,1.36
+9161,acenaphthylene,C12H8,0.8987
+9171,chrysene,C18H12,1.274
+9253,cyclopentane,C5H10,0.7457
+9265,cycloheptane,C7H14,0.8098
+9268,cyclododecane,C12H24,0.82
+9275,bis(2-ethylhexyl) hydrogen phosphate,C16H35O4P,0.975
+9294,"(1R,2S)-2-(methylamino)-1-phenylpropan-1-ol",C10H15NO,1.0085
+9317,lead(2+) diacetate,C4H6O4Pb,3.25
+9321,hydrazine,H4N2,1.0036
+9359,stibane,H3Sb,2.26
+9385,"2,2-dichloro-1,1,1-trifluoroethane",C2HCl2F3,1.4638
+9388,"1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluorooctane-1-sulfonyl fluoride",C8F18O2S,1.824
+9411,"5-bromo-3-butan-2-yl-6-methyl-1H-pyrimidine-2,4-dione",C9H13BrN2O2,1.55
+9507,"1,3-bis(4-nitrophenyl)urea;4,6-dimethyl-1H-pyrimidin-2-one",C19H18N6O6,0.5
+9554,"2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-pentadecafluorooctanoic acid",C8HF15O2,1.792
+9609,ethylsulfanylethane,C4H10S,0.8362
+9631,"1,2-dichloro-1,1,2-trifluoroethane",C2HCl2F3,1.5
+9632,"1-chloro-1,1,2,2-tetrafluoroethane",C2HClF4,1.379
+9633,"1,1,1,2,2-pentafluoroethane",C2HF5,1.23
+9635,"1,1,1-trichloro-2,2,2-trifluoroethane",C2Cl3F3,1.579
+9638,"1,1,1,2,2,3,3,4,4,4-decafluorobutane",C4F10,1.6484
+9639,"1,1,1,2,2,3,3,4,4,5,5,6,6,6-tetradecafluorohexane",C6F14,1.691
+9665,"1,1,2-trifluoroethene",C2HF3,1.26
+9737,2-fluoroethanol,C2H5FO,1.104
+9775,"1,1-dichloro-1,2,2,2-tetrafluoroethane",C2Cl2F4,1.455
+9808,2-fluorobenzoyl chloride,C7H4ClFO,1.328
+9864,cyanamide,CH2N2,1.282
+9868,"1,1,1-trifluoroethane",C2H3F3,1.176
+10026,pentyl nitrite,C5H11NO2,0.8817
+10039,sulfanylidenemethanone,COS,1.274
+10107,"[2-chloro-1-(2,4-dichlorophenyl)ethenyl] diethyl phosphate",C12H14Cl3O4P,1.36
+10110,prop-2-ynoic acid,C3H2O2,1.138
+10340,disodium;carbonate,CNa2O3,2.54
+10477,carbononitridic chloride,CClN,1.24
+10478,carbononitridic iodide,CIN,2.84
+10541,trimethyl phosphate,C3H9O4P,1.2144
+10555,1-chloro-2-methylprop-1-ene,C4H7Cl,0.9186
+10563,barium(2+) carbonate,CBaO3,4.308
+10564,cadmium(2+) carbonate,CCdO3,5.026
+10565,cobalt(2+) carbonate,CCoO3,4.2
+10567,"1,1-dichloropropan-2-one",C3H4Cl2O,1.304
+10686,"1,2,3-trimethylbenzene",C9H12,0.8944
+10703,1-methyl-2-propan-2-ylbenzene,C10H14,0.8766
+10707,"1,2-dinitrobenzene",C6H4N2O4,1.3119
+10722,2-methylbenzaldehyde,C8H8O,1.0328
+10757,2-chloro-1-phenylethanone,C8H7ClO,1.324
+10800,"2-methyl-4,6-dinitrophenol",C7H6N2O5,1.58
+10812,1-methyl-3-propan-2-ylbenzene,C10H14,0.861
+10848,2-chloro-N-(2-chloroethyl)-N-ethylethanamine,C6H13Cl2N,1.09
+10867,benzylsulfanylmethylbenzene,C14H14S,1.0583
+10899,1-chloropropane,C3H7Cl,0.8899
+10908,tert-butyl acetate,C6H12O2,0.8665
+10911,"2,2,4,4,6,6,8,8,10,10,12,12-dodecamethyl-1,3,5,7,9,11-hexaoxa-2,4,6,8,10,12-hexasilacyclododecane",C12H36O6Si6,0.9672
+10912,bis[[[dimethyl(trimethylsilyloxy)silyl]oxy-dimethylsilyl]oxy]-dimethylsilane,C16H48O6Si7,0.9012
+10913,"2,2,4,4,6,6,8,8,10,10-decamethyl-1,3,5,7,9,2,4,6,8,10-pentaoxapentasilecane",C10H30O5Si5,0.9593
+10947,3-methylcyclopentadecan-1-one,C16H30O,0.9921
+10967,chloro(chloromethoxy)methane,C2H4Cl2O,1.323
+10977,1-chloropentane,C5H11Cl,0.882
+10986,cadmium(2+) diacetate,C4H6CdO4,2.34
+10998,cobalt(2+) diformate,C2H2CoO4,2.129
+11006,hexadecane,C16H34,0.7701
+11008,dotriacontane,C32H66,0.8124
+11029,magnesium carbonate,CMgO3,1.73
+11125,dilithium;carbonate,CLi2O3,2.11
+11130,"N,N-diethylethanamine;hydrochloride",C6H16ClN,1.0689
+11164,oxiran-2-ylmethanol,C3H6O2,1.143
+11168,methyl thiocyanate,C2H3NS,1.068
+11171,[dimethyl(trimethylsilyloxy)silyl]oxy-[[[[dimethyl(trimethylsilyloxy)silyl]oxy-dimethylsilyl]oxy-dimethylsilyl]oxy-dimethylsilyl]oxy-dimethylsilane,C18H54O7Si8,0.913
+11178,zinc bis(octadecanoate),C36H70O4Zn,1.095
+11192,zinc diacetate,C4H6O4Zn,4.04
+11195,zinc diformate,C2H2O4Zn,2.207
+11201,"1,1-dibromoethane",C2H4Br2,2.0555
+11207,methanesulfonyl fluoride,CH3FO2S,1.368
+11230,4-methyl-1-propan-2-ylcyclohex-3-en-1-ol,C10H18O,0.926
+11248,iron(2+) carbonate,CFeO3,3.9
+11251,3-methylbutan-2-one,C5H10O,0.8501
+11430,dipotassium;carbonate,CK2O3,2.29
+11443,"2,4-diisocyanato-1-methylbenzene",C9H6N2O2,1.22
+11463,1-methyl-4-propan-2-ylidenecyclohexene,C10H16,0.8632
+11505,(4-methylphenyl)methanol,C8H10O,0.978
+11552,3-methylbutanal,C5H10O,0.7977
+11568,3-aminophenol,C6H7NO,1.195
+11575,iodobenzene,C6H5I,1.808
+11584,prop-2-enyl acetate,C5H8O2,0.9275
+11591,dicyanomercury,C2HgN2,4
+11635,octadecane,C18H38,0.7768
+11636,heptacosane,C27H56,0.7796
+11648,methylselanylmethane,C2H6Se,1.4077
+11673,2-chloro-2-nitropropane,C3H6ClNO2,1.23
+11715,1-bromopropan-2-one,C3H5BrO,1.634
+11722,methyl carbamate,C2H5NO2,1.1361
+11727,lead(2+) carbonate,CO3Pb,6.582
+11738,"3,4,4-trimethylpent-2-ene",C8H16,0.735
+11742,4-(2-phenylpropan-2-yl)phenol,C15H16O,1.115
+11750,1-chloro-1-nitropropane,C3H6ClNO2,1.209
+11772,"3-methyl-2,4,6-trinitrophenol",C7H5N3O7,1.75
+11813,"2-methyl-1,3-dinitrobenzene",C7H6N2O4,1.2833
+11814,"2-chloro-1,3-dinitrobenzene",C6H3ClN2O4,1.6867
+11839,"1,3,5-tribromo-2-methoxybenzene",C7H5Br3O,2.491
+11855,"1,2,3,4,5-pentachlorobenzene",C6HCl5,1.609
+11883,"4-methyl-1,2-dinitrobenzene",C7H6N2O4,1.2594
+11904,1-ethenyl-2-methylbenzene,C9H10,0.9077
+11905,1-(bromomethyl)-2-chlorobenzene,C7H6BrCl,1.583
+11957,N-methyl-N-phenylnitrous amide,C7H8N2O,1.124
+11966,tert-butyl benzenecarboperoxoate,C11H14O3,1.021
+12005,"2,4-dibromophenol",C6H4Br2O,2.07
+12008,2-chloro-5-methylphenol,C7H7ClO,1.215
+12021,dimethyl carbonate,C3H6O3,1.0636
+12099,1-(bromomethyl)-3-methylbenzene,C8H9Br,1.3711
+12105,3-methylbenzaldehyde,C8H8O,1.0189
+12130,"N,N-dipropylnitrous amide",C6H14N2O,0.9163
+12146,cyclohexyl acetate,C8H14O2,0.968
+12161,1-ethenyl-4-methylbenzene,C9H10,0.9173
+12210,6-methylheptan-3-one,C8H16O,0.8304
+12223,"1,2-difluoroethane",C2H4F2,0.913
+12228,methylimino(oxo)methane,C2H3NO,0.923
+12232,(methyldisulfanyl)methane,C2H6S2,1.0625
+12288,4-chloropyridine,C5H4ClN,1.2
+12374,"hexane-1,6-diol",C6H14O2,0.967
+12388,tridecane,C13H28,0.7564
+12389,tetradecane,C14H30,0.7628
+12391,pentadecane,C15H32,0.7685
+12398,heptadecane,C17H36,0.778
+12401,nonadecane,C19H40,0.7855
+12403,henicosane,C21H44,0.7919
+12405,docosane,C22H46,0.7944
+12406,pentacosane,C25H52,0.812
+12407,hexacosane,C26H54,0.7783
+12408,octacosane,C28H58,0.8067
+12409,nonacosane,C29H60,0.8083
+12410,hentriacontane,C31H64,0.781
+12412,hexatriacontane,C36H74,0.7803
+12418,"1,1,1,2-tetrachloroethane",C2H2Cl4,1.5406
+12512,2-ethoxy-2-methylpropane,C6H14O,0.736
+12525,manganese(2+) diacetate,C4H6MnO4,1.59
+12534,tricosane,C23H48,0.7785
+12535,triacontane,C30H62,0.8097
+12592,tetracosane,C24H50,0.7991
+12620,docosan-1-ol,C22H46O,0.8063
+12661,4-methylideneoxetan-2-one,C4H4O2,1.0877
+12668,"cyclododeca-1,5,9-triene",C12H18,0.84
+12671,dichlorophosphorylmethane,CH3Cl2OP,1.39
+12682,tetramethyl silicate,C4H12O4Si,1.0232
+12695,"1,1,1,3,3,3-hexafluoropropan-2-one",C3F6O,1.33
+12712,tributyl borate,C12H27BO3,0.8567
+12713,2-ethylhexyl 2-methylprop-2-enoate,C12H22O2,0.88
+12722,"1,1,1,3,3,3-hexafluoropropane",C3H2F6,1.4343
+12734,"N,N'-di(propan-2-yl)methanediimine",C7H14N2,0.806
+12738,octadecyl 3-(3-octadecoxy-3-oxopropyl)sulfanylpropanoate,C42H82O4S,1.027
+12898,N-[dichloro(fluoro)methyl]sulfanyl-N-(dimethylsulfamoyl)-4-methylaniline,C10H13Cl2FN2O2S2,1.52
+12902,"2,4,6-tritert-butylphenol",C18H30O,0.864
+12932,N-[2-di(propan-2-yloxy)phosphinothioylsulfanylethyl]benzenesulfonamide,C14H24NO4PS3,1.224
+12983,1-chloro-2-fluoroethane,C2H4ClF,1.1747
+13032,N-propan-2-ylaniline,C9H13N,0.9526
+13129,"1,1,1,2-tetrafluoroethane",C2H2F4,1.2072
+13140,prop-2-enoyl chloride,C3H3ClO,1.1136
+13165,2-hydroxyethyl prop-2-enoate,C5H8O3,1.011
+13195,5-methyl-1H-imidazole,C4H6N2,1.0416
+13290,"4-N-(3-methoxypropyl)-6-methylsulfanyl-2-N-propan-2-yl-1,3,5-triazine-2,4-diamine",C11H21N5OS,1.186
+13361,methoxyphosphonoyloxymethane,C2H7O3P,1.2002
+13514,"1,1,1-trichloropropan-2-one",C3H3Cl3O,1.435
+13524,ethyl 2-diethoxyphosphinothioylsulfanylacetate,C8H17O4PS2,1.18
+13528,2-methylprop-2-enoyl chloride,C4H5ClO,1.0871
+13571,trichloro(hexyl)silane,C6H13Cl3Si,1.11
+13583,dodecan-1-amine,C12H27N,0.8015
+13586,2-ethenyloxirane,C4H6O,0.9006
+13591,1-nitrosopyrrolidine,C4H8N2O,1.085
+13709,"3-(dimethoxyphosphinothioylsulfanylmethyl)-5-methoxy-1,3,4-thiadiazol-2-one",C6H11N2O4PS3,1.51
+13836,2-chloroethyl(trimethyl)azanium chloride,C5H13Cl2N,1.15
+13838,[dimethyl-(trimethylsilylamino)silyl]methane,C6H19NSi2,0.7741
+14074,2-(aziridin-1-yl)ethanol,C4H9NO,1.088
+14257,undecane,C11H24,0.7402
+14487,bis(2-methylpropyl)alumane,C8H19Al,0.798
+14716,2-ethylhexyl diphenyl phosphate,C20H27O4P,1.09
+14767,dialuminum;triberyllium;hexakis(dioxido(oxo)silane),Al2Be3O18Si6,2.64
+14771,Unknown_14771,As2O5,4.32
+14773,barium(2+) peroxide,BaO2,4.96
+14775,oxoberyllium,BeO,3.01
+14778,oxocalcium,CaO,3.34
+14779,calcium peroxide,CaO2,2.9
+14783,sulfanylidenecadmium,CdS,4.5
+14792,oxomagnesium,MgO,3.6
+14793,dioxolead,O2Pb,9.375
+14797,potassium hydroxide,HKO,2.044
+14798,sodium hydroxide,HNaO,2.13
+14809,hydrogen peroxide;zinc,H2O2Zn,1.57
+14815,dioxouranium(2+) sulfate,O6SU,3.28
+14817,"1,3,5,7-tetrakis(sulfanylidene)-2,4,6,8,9,10-hexathia-1lambda5,3lambda5,5lambda5,7lambda5-tetraphosphatricyclo[3.3.1.13,7]decane",P4S10,2.03
+14827,oxolead,OPb,9.64
+14832,sulfanylidenecobalt,CoS,5.45
+14834,tris(lead(2+));dicarbonate;dihydroxide,C2H2O8Pb3,6.14
+14846,2-methoxypropan-1-ol,C4H10O2,0.938
+14855,4-chloro-2-methylphenol,C7H7ClO,1.2
+14917,fluorane,FH,0.29
+14935,azanium;fluoride;hydrofluoride,F2H5N,1.5
+14940,oxomanganese,MnO,5.37
+14985,"(2R)-2,5,7,8-tetramethyl-2-[(4R,8R)-4,8,12-trimethyltridecyl]-3,4-dihydrochromen-6-ol",C29H50O2,0.95
+15088,"dimethyl benzene-1,3-dicarboxylate",C10H10O4,1.194
+15098,tetrabutylstannane,C16H36Sn,1.054
+15286,1-propoxypropan-2-ol,C6H14O2,0.8886
+15413,2-methoxy-2-methylpropane,C5H12O,0.7353
+15442,"1,2-dichloro-1,1-difluoroethane",C2H2Cl2F2,1.4163
+15546,5-amino-4-chloro-2-phenylpyridazin-3-one,C10H8ClN3O,1.54
+15586,"1,1-dichloro-1-fluoroethane",C2H3Cl2F,1.25
+15589,dichloro(diethyl)silane,C4H10Cl2Si,1.0504
+15600,decane,C10H22,0.7255
+15661,ethyl(trimethyl)plumbane,C5H14Pb,1.88
+15662,diethyl(dimethyl)plumbane,C6H16Pb,1.79
+15663,triethyl(methyl)plumbane,C7H18Pb,1.71
+15666,azanium thiocyanate,CH4N2S,1.3057
+16002,"2-butoxyethyl 2-(2,4-dichlorophenoxy)acetate",C14H18Cl2O4,1.232
+16115,"3-[4-(4-chlorophenoxy)phenyl]-1,1-dimethylurea",C15H15ClN2O2,1.34
+16562,"1,1-dimethyl-3-[3-(trifluoromethyl)phenyl]urea",C10H11F3N2O,1.39
+16591,1-(prop-2-enyldisulfanyl)propane,C6H12S2,0.9289
+16638,propyl 2-methylprop-2-enoate,C7H12O2,0.9022
+16680,"(2,2-dimethyl-3-prop-2-enoyloxypropyl) prop-2-enoate",C11H16O4,1.031
+16720,"naphthalene-1,5-diamine",C10H10N2,1.4
+16932,1-methylpyrene,C17H12,1.213
+16933,8-methylbenzo[a]anthracene,C19H14,1.231
+17004,2-tert-butyl-4-methylphenol,C11H16O,0.9247
+17046,2-[4-(oxiran-2-ylmethoxy)butoxymethyl]oxirane,C10H18O4,1.1
+17047,1-[(4-methyl-2-nitrophenyl)diazenyl]naphthalen-2-ol,C17H13N3O3,1.5
+17049,2-(butoxymethyl)oxirane,C7H14O2,0.908
+17109,"6-methyl-[1,3]dithiolo[4,5-b]quinoxalin-2-one",C10H6N2OS2,1.556
+17215,trimethoxysilane,C3H10O3Si,0.86
+17520,"1,2-benzothiazol-3-one",C7H5NOS,1.483
+17596,"1,3,5,7-tetranitro-1,3,5,7-tetrazocane",C4H8N8O8,1.903
+17822,"2-chloro-1,1,1,2-tetrafluoroethane",C2HClF4,1.364
+18052,prop-2-enyl carbonochloridate,C4H5ClO2,1.136
+18171,diazanium;3-carboxy-3-hydroxypentanedioate,C6H14N2O7,1.48
+18177,"2,2-dichloroacetonitrile",C2HCl2N,1.369
+18430,2-(bromomethyl)oxirane,C3H5BrO,1.615
+18502,isocyanatocyclohexane,C7H11NO,0.98
+18617,"2,2-dibromoacetonitrile",C2HBr2N,2.296
+18771,"5,10-dioxobenzo[g][1,4]benzodithiine-2,3-dicarbonitrile",C14H4N2O2S2,1.58
+18932,2-methylpyrene,C17H12,1.213
+18996,"3-(2-methylpiperidin-1-yl)propyl 3,4-dichlorobenzoate",C16H21Cl2NO2,1.18
+19005,zinc carbonate,CO3Zn,4.4
+20011,"1-(3-chloroprop-2-enyl)-3,5,7-triaza-1-azoniatricyclo[3.3.1.13,7]decane chloride",C9H16Cl2N4,0.4
+20083,octan-2-ol,C8H18O,0.8193
+21202,1-isocyanato-4-[(4-isocyanatocyclohexyl)methyl]cyclohexane,C15H22N2O2,1.066
+21238,barium(2+);bis(5-chloro-2-[(2-hydroxynaphthalen-1-yl)diazenyl]-4-methylbenzenesulfonate),C34H24BaCl2N4O8S2,1.66
+21307,"6-methyl-N-phenyl-2,3-dihydro-1,4-oxathiine-5-carboxamide",C12H13NO2S,1.7
+21330,"6-methyl-4,4-dioxo-N-phenyl-2,3-dihydro-1,4-oxathiine-5-carboxamide",C12H13NO4S,1.41
+21354,trichloro(octyl)silane,C8H17Cl3Si,1.073
+21492,2-hydroxyethyl carbamate,C3H7NO3,1.2852
+21574,"3,5,5-trimethylhexanal",C9H18O,0.82
+22094,"propan-2-yl 2,2-bis(4-chlorophenyl)-2-hydroxyacetate",C17H16Cl2O3,1.36
+22188,"3-tert-butyl-5-chloro-6-methyl-1H-pyrimidine-2,4-dione",C9H13ClN2O2,1.34
+22206,"2-N-tert-butyl-6-chloro-4-N-ethyl-1,3,5-triazine-2,4-diamine",C9H16ClN5,1.122
+22856,"2-methylbenzene-1,4-diamine;sulfuric acid",C7H12N2O4S,1.366
+22947,"1,3-bis(hydroxymethyl)-5,5-dimethylimidazolidine-2,4-dione",C7H12N2O4,0.4
+23056,"1-azabicyclo[2.2.2]octan-3-yl 2-hydroxy-2,2-diphenylacetate",C21H23NO3,0.51
+23558,didecyl(dimethyl)azanium chloride,C22H48ClN,0.87
+23925,iron,Fe,7.87
+23930,manganese,Mn,7.3
+23932,molybdenum,Mo,10.2
+23937,osmium,Os,22.59
+23938,palladium,Pd,12.02
+23940,plutonium,Pu,19.7
+23948,rhodium,Rh,12.41
+23956,tantalum,Ta,14.491
+23957,technetium,Tc,11
+23960,thorium,Th,11.7
+23973,cadmium,Cd,8.69
+23982,gadolinium,Gd,7.9
+23989,uranium,U,19.1
+23993,yttrium,Y,4.47
+23994,zinc,Zn,7.133
+23995,zirconium,Zr,6.52
+23997,californium,Cf,15.1
+24008,lead(2+) sulfate,O4PbS,6.2
+24009,tris(lead(2+)) diphosphate,O8P2Pb3,6.9
+24083,magnesium sulfate,MgO4S,2.66
+24142,butyl(trichloro)silane,C4H9Cl3Si,1.1606
+24203,disodium;hydrogen phosphate,HNa2O4P,1.7
+24243,trisodium;phosphate,Na3O4P,2.54
+24287,tetrachlorostannane,Cl4Sn,2.34
+24290,dichloropalladium,Cl2Pd,4
+24294,pentachloro-lambda5-stibane,Cl5Sb,3.1
+24393,iron(2+) sulfate,FeO4S,3.56
+24402,azanium dihydrogen phosphate,H6NO4P,1.8
+24414,barium(2+) sulfate,BaO4S,4.49
+24424,zinc sulfate,O4SZn,3.8
+24437,disodium;sulfite,Na2O3S,2.63
+24456,tricalcium diphosphate,Ca3O8P2,3.14
+24459,dichlorolead,Cl2Pb,5.85
+24460,dioxido(dioxo)chromium;lead(2+),CrO4Pb,6.12
+24464,dioxido(dioxo)tungsten;lead(2+),O4PbW,8.24
+24470,silver nitrate,AgNO3,4.35
+24479,dichlorotin,Cl2Sn,3.9
+24489,Unknown_24489,Na2O4S2,2.38
+24504,calcium dihypochlorite,CaCl2O2,2.35
+24518,zinc dinitrate,N2O6Zn,2.065
+24532,lithium azanide,H2LiN,1.18
+24540,diazanium;hydrogen phosphate,H9N2O4P,1.619
+24551,difluorozinc,F2Zn,4.9
+24554,trifluorostibane,F3Sb,4.38
+24555,tetrafluoro-lambda4-sulfane,F4S,1.95
+24557,pentafluoro-lambda5-stibane,F5Sb,3.1
+24572,hydrogen arsorate;lead(2+),AsHO4Pb,5.943
+24580,manganese(2+) sulfate,MnO4S,2.107
+24586,nickel(2+) sulfate,NiO4S,4.01
+24587,barium(2+) dipermanganate,BaMn2O8,3.77
+24588,beryllium dichloride,BeCl2,1.9
+24589,beryllium difluoride,BeF2,2.1
+24594,trifluoro-lambda3-bromane,BrF3,2.803
+24600,diazanium;oxido-(oxido(dioxo)chromio)oxy-dioxochromium,Cr2H8N2O7,2.155
+24606,pentafluoro-lambda5-bromane,BrF5,2.4604
+24630,triiodostibane,I3Sb,4.92
+24637,trifluoro-lambda3-chlorane,ClF3,1.825
+24639,azanium perchlorate,ClH4NO4,1.95
+24647,Unknown_24647,Cl2OSe,2.44
+24682,sulfur trioxide,O3S,0.63
+24738,"6-chloro-4-N-cyclopropyl-2-N-propan-2-yl-1,3,5-triazine-2,4-diamine",C9H14ClN5,1.24
+24798,barium(2+) dinitrate,BaN2O6,3.24
+24812,trichloroindigane,Cl3In,4
+24814,trichlorostibane,Cl3Sb,3.14
+24817,tetrachlorozirconium,Cl4Zr,2.8
+24819,pentachloro-lambda5-phosphane,Cl5P,2.114
+24820,difluorocobalt,CoF2,4.43
+24870,Unknown_24870,ClO2,1.77
+24924,lead(2+) dinitrate,N2O6Pb,4.53
+24931,diiodolead,I2Pb,6.16
+24947,dichlorocadmium,CdCl2,4.08
+24959,calcium dipermanganate,CaMn2O8,2.4
+24962,cadmium(2+) sulfate,CdO4S,4.69
+24965,cobalt(2+) sulfate,CoO4S,1.948
+25000,cobalt(2+) dinitrate,CoN2O6,2.49
+25134,tribromoborane,BBr3,2.6
+25154,cadmium(2+) dinitrate,CdN2O6,3.6
+25204,barium(2+) dichloride,BaCl2,3.9
+25206,zinc dichlorate,Cl2O6Zn,2.15
+25352,Unknown_25352,N2O4,1.45
+25408,disodium;oxido-(oxido(dioxo)chromio)oxy-dioxochromium,Cr2Na2O7,2.52
+25429,methyl N-(1H-benzimidazol-2-yl)carbamate,C9H9N3O2,1.45
+25466,potassium;dizinc;bis(dioxido(dioxo)chromium);hydroxide,Cr2HKO9Zn2,3.5
+25477,trimagnesium;bis(hydroxy(trioxido)silane);hydrate,H4Mg3O9Si2,2.25
+25489,dilithium;peroxide,Li2O2,2.31
+25508,chloro(diethyl)alumane;dichloro(ethyl)alumane,C6H15Al2Cl3,1.092
+25517,azanium chloride,ClH4N,1.519
+25519,diazanium;sulfide,H8N2S,1
+25670,tert-butylsulfanylmethylsulfanyl-diethoxy-sulfanylidene-lambda5-phosphane,C9H21O2PS3,1.105
+25879,beryllium dihydroxide,BeH2O2,1.92
+25912,3-(4-bromo-3-chlorophenyl)-1-methoxy-1-methylurea,C9H10BrClN2O2,1.68
+25914,N-ethylbutan-1-amine,C6H15N,0.7398
+26040,formaldehyde;iron,C5FeO5,1.46
+26042,dioxotitanium,O2Ti,4.17
+26077,beryllium sulfate,BeO4S,2.5
+26089,zinc dioxido(dioxo)chromium,CrO4Zn,3.4
+26111,"1,6,7,8,9,14,15,16,17,17,18,18-dodecachloropentacyclo[12.2.1.16,9.02,13.05,10]octadeca-7,15-diene",C18H12Cl12,1.8
+26627,dilithium;dioxido(dioxo)chromium,CrLi2O4,2.426
+26793,zirconium(4+) disulfate,O8S2Zr,3.22
+27375,"3-(3-chloro-4-methylphenyl)-1,1-dimethylurea",C10H13ClN2O,140
+27423,"2,2-bis(prop-2-enoyloxymethyl)butyl prop-2-enoate",C15H20O6,1.11
+27982,2-chloroethylphosphonic acid,C2H6ClO3P,1.2
+28003,2-[di(propan-2-yl)amino]ethyl 2-methylprop-2-enoate,C12H23NO2,0.9
+28019,Unknown_28019,K2O5S2,2.3
+28116,zinc hexafluorosilicon(2-),F6SiZn,2.104
+28118,hydron tetrafluoroborate,BF4H,1.8
+28127,disodium;hexafluorosilicon(2-),F6Na2Si,2.7
+28145,diazanium;hexafluorosilicon(2-),F6H8N2Si,2.011
+28292,[ethoxy(phenylsulfanyl)phosphoryl]sulfanylbenzene,C14H15O2PS2,1.251
+28777,"2-cyclohexylsulfanylisoindole-1,3-dione",C14H15NO2S,1.33
+28936,"propan-2-yl 2,2-bis(4-bromophenyl)-2-hydroxyacetate",C17H16Br2O3,1.49
+29078,dioxido(dioxo)chromium;lead(2+);oxolead,CrO5Pb2,5.5
+30541,2-ethylhexyl 4-(dimethylamino)benzoate,C17H27NO2,0.995
+30684,"N-diethoxyphosphoryl-1,3-dithietan-2-imine",C6H12NO3PS2,1.3
+30773,"2-[[4-chloro-6-(ethylamino)-1,3,5-triazin-2-yl]amino]-2-methylpropanenitrile",C9H13ClN6,0.35
+31070,N-[ethoxy-(3-methyl-4-methylsulfanylphenoxy)phosphoryl]propan-2-amine,C13H22NO3PS,1.15
+31170,indiganylidynephosphane,InP,4.81
+31200,dimethoxy-(3-methyl-4-nitrophenoxy)-sulfanylidene-lambda5-phosphane,C9H12NO5PS,1.3227
+31234,3-phenylpropan-1-ol,C9H12O,0.995
+31241,2-ethylhexanal,C8H16O,0.854
+31244,4-methoxybenzaldehyde,C8H8O2,1.1191
+31246,heptan-4-one,C7H14O,0.8174
+31254,N-methylformamide,C2H5NO,0.9961
+31263,propanoyl propanoate,C6H10O3,1.011
+31272,butyl acetate,C6H12O2,0.8825
+31275,"1,4-dioxane",C4H8O2,1.0337
+31288,2-(2-butoxyethoxy)ethyl acetate,C10H20O4,0.985
+31289,nonanal,C9H18O,0.8264
+31295,nitric acid;urea,CH5N3O4,1.69
+31301,"1,2-dibromo-1,1,2,2-tetrafluoroethane",C2Br2F4,2.149
+31344,"2,2-dimethylpropane-1,3-diol",C5H12O2,1.1
+31373,"1,1,2,2-tetrachloroethene",C2Cl4,1.623
+31398,"1-chloropyrrolidine-2,5-dione",C4H4ClNO2,1.65
+31404,"2,6-ditert-butyl-4-methylphenol",C15H24O,0.8937
+31416,"1,4-bis(4-methylanilino)anthracene-9,10-dione",C28H22N2O2,0.45
+31423,pyrene,C16H10,1.271
+31645,"[2-(dimethylamino)-5,6-dimethylpyrimidin-4-yl] N,N-dimethylcarbamate",C11H18N4O2,1.21
+31657,methyl 2-(dimethylamino)-N-(methylcarbamoyloxy)-2-oxoethanimidothioate,C7H13N3O3S,0.97
+31677,"N-(butoxymethyl)-2-chloro-N-(2,6-diethylphenyl)acetamide",C17H26ClNO2,1.07
+31896,zinc dipermanganate,Mn2O8Zn,2.45
+32184,"diethoxy-[(1-phenyl-1,2,4-triazol-3-yl)oxy]-sulfanylidene-lambda5-phosphane",C12H16N3O3PS,1.2514
+33032,(2S)-2-aminopentanedioic acid,C5H9NO4,1.538
+33344,"5-chloro-2-methyl-1,2-thiazol-3-one",C4H4ClNOS,1.296
+33446,dioxido-oxo-sulfanylidene-lambda6-sulfane;lead(2+),O3PbS2,5.18
+33599,"bis(8-methylnonyl) benzene-1,2-dicarboxylate",C28H46O4,0.966
+34468,"3-N,3-N-diethyl-2,4-dinitro-6-(trifluoromethyl)benzene-1,3-diamine",C11H13F3N4O4,1.5
+37175,"1-[2-(2,4-dichlorophenyl)-2-prop-2-enoxyethyl]imidazole",C14H14Cl2N2O,1.348
+38037,"1,3-dichloro-5-(3-chlorophenyl)benzene",C12H7Cl3,1.33
+39230,"methyl 5-(2,4-dichlorophenoxy)-2-nitrobenzoate",C14H9Cl2NO5,1.155
+39676,"3-(3,5-dichlorophenyl)-5-ethenyl-5-methyl-1,3-oxazolidine-2,4-dione",C12H9Cl2NO3,1.51
+39793,N-[2-[ethoxy(methyl)phosphoryl]sulfanylethyl]-N-propan-2-ylpropan-2-amine,C11H26NO2PS,1.0083
+39800,"2-methyl-1,2-thiazol-3-one",C4H5NOS,1.35
+40818,2-nitrooxyethyl nitrate,C2H4N2O6,1.4918
+41368,"1-(4-chlorophenoxy)-3,3-dimethyl-1-(1,2,4-triazol-1-yl)butan-2-ol",C14H18ClN3O2,1.22
+41385,"5,6-dimethyl-2,3-dihydro-1,4-dithiine 1,1,4,4-tetraoxide",C6H10O4S2,1.59
+41428,"2-[(3,5,6-trichloro-2-pyridinyl)oxy]acetic acid",C7H4Cl3NO3,1.85
+42981,1-dodecylazepan-2-one,C18H35NO,0.91
+43079,1-methyl-3-phenyl-5-[3-(trifluoromethyl)phenyl]pyridin-4-one,C19H14F3NO,0.358
+44465,"N-methyl-2,4-dinitro-N-(2,4,6-tribromophenyl)-6-(trifluoromethyl)aniline",C14H7Br3F3N3O4,2.169
+45452,1-(2-chloroethylsulfanyl)-2-[2-(2-chloroethylsulfanyl)ethoxy]ethane,C8H16Cl2OS2,1.24
+47866,"2-N-cyclopropyl-1,3,5-triazine-2,4,6-triamine",C6H10N6,1.35
+47898,N-(3-propan-2-yloxyphenyl)-2-(trifluoromethyl)benzamide,C17H16F3NO2,1.32
+50516,[cyano-(3-phenoxyphenyl)methyl] 2-[2-chloro-4-(trifluoromethyl)anilino]-3-methylbutanoate,C26H22ClF3N2O3,1.29
+50897,butyl 2-[4-[[5-(trifluoromethyl)-2-pyridinyl]oxy]phenoxy]propanoate,C19H20F3NO4,1.21
+51556,5-[2-chloro-4-(trifluoromethyl)phenoxy]-N-methylsulfonyl-2-nitrobenzamide,C15H10ClF3N2O6S,1.28
+52997,"methyl 2-[(4,6-dimethylpyrimidin-2-yl)carbamoylsulfamoyl]benzoate",C15H16N4O5S,1.48
+53597,azanium 2-amino-4-[hydroxy(methyl)phosphoryl]butanoate,C5H15N2O4P,1.4
+54738,2-(4-methyl-5-oxo-4-propan-2-yl-1H-imidazol-2-yl)pyridine-3-carboxylic acid,C13H15N3O3,0.34
+60984,methyl 2-bromoacetate,C3H5BrO2,1.635
+61012,2-(diethylamino)ethyl 2-methylprop-2-enoate,C10H19NO2,0.92
+61106,"2,2,2-trifluoroacetyl chloride",C2ClF3O,1.384
+61109,"1,1,3,3,3-pentafluoro-2-(trifluoromethyl)prop-1-ene",C4F8,1.592
+61112,"3,3-dichloro-1,1,1,2,2-pentafluoropropane",C3HCl2F5,1.55
+61198,2-(2-nitrooxyethoxy)ethyl nitrate,C4H8N2O7,1.377
+61247,2-methoxy-2-methylbutane,C6H14O,0.766
+61437,Unknown_61437,Cl3N,1.653
+61546,trimagnesium bis(phosphorus(3-)),Mg3P2,2.06
+61547,trisodium;phosphorus(3-),Na3P,1.74
+61600,diazidolead,N6Pb,4.7
+61634,"3,5-dimethylcyclopentane-1,2-dione",C7H10O2,0.5
+61697,Unknown_61697,BrCl,2.32
+61745,magnesium peroxide,MgO2,3
+61789,"lead(2+);2,4,6-trinitrobenzene-1,3-diolate",C6HN3O8Pb,3.06
+61818,"[(2R,3R,4R,5R)-1,2,4,5,6-pentanitrooxyhexan-3-yl] nitrate",C6H8N6O18,1.8
+61938,(3-methylsulfonylbutan-2-ylideneamino) N-methylcarbamate,C7H14N2O4S,1.21
+61948,2-bromo-2-(bromomethyl)pentanedinitrile,C6H6Br2N2,0.97
+62010,"4,4-dimethyl-1,3-oxazolidine",C5H11NO,0.99
+62067,"N-[2,4-dimethyl-5-(trifluoromethylsulfonylamino)phenyl]acetamide;2-(2-hydroxyethylamino)ethanol",C15H24F3N3O5S,0.69
+62097,3-iodoprop-2-ynyl N-butylcarbamate,C8H12INO2,1.575
+62155,methyl N-[methyl-[methyl-(1-methylsulfanylethylideneamino)oxycarbonylamino]sulfanylcarbamoyl]oxyethanimidothioate,C10H18N4O4S3,1.44
+62204,"(3E)-penta-1,3-diene",C5H8,0.671
+62324,propanoyl chloride,C3H5ClO,1.0646
+62329,"1-tert-butyl-3,5-dimethyl-2,4,6-trinitrobenzene",C12H15N3O6,0.77
+62353,"1,3-dichloro-1,1,2,2,3-pentafluoropropane",C3HCl2F5,1.56
+62648,diazanium;sulfonatooxy sulfate,H8N2O8S2,1.982
+62695,(E)-but-2-ene,C4H8,0.6042
+62714,lithium hydride,HLi,0.78
+62750,cesium hydroxide,CsHO,3.68
+62781,"1,1-dimethylpiperidin-1-ium chloride",C7H16ClN,1.187
+64685,"1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",C10H18O,1.011
+65575,"(1S,2R,5S,7R,8R)-2,6,6,8-tetramethyltricyclo[5.3.1.01,5]undecan-8-ol",C15H26O,0.9479
+67184,"1-bromopyrrolidine-2,5-dione",C4H4BrNO2,2.098
+67734,"1,1,2,2,3,3,4,4,5,5,6,6,6-tridecafluorohexane-1-sulfonic acid",C6HF13O3S,1.841
+67815,"1,1,2,2,3,3,4,4,4-nonafluorobutane-1-sulfonic acid",C4HF9O3S,1.811
+67818,"2,2,3,3,4,4,5,5,6,6,7,7,7-tridecafluoroheptanoic acid",C7HF13O2,1.792
+67940,"1,1,1,2,3,3,3-heptafluoropropane",C3HF7,1.394
+69610,difluorophosphorylmethane,CH3F2OP,1.3314
+73281,"2-[(4,6-dimethoxypyrimidin-2-yl)carbamoylsulfamoyl]-N,N-dimethylpyridine-3-carboxamide",C15H18N6O6S,9.53
+73282,"1-[2-(2-chloroethoxy)phenyl]sulfonyl-3-(4-methoxy-6-methyl-1,3,5-triazin-2-yl)urea",C14H16ClN5O5S,1.5
+73659,"(4aS,6aR,6aS,6bR,8aR,10R,11R,12aR,14bS)-10,11-dihydroxy-2,2,6a,6b,9,9,12a-heptamethyl-1,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydropicene-4a-carboxylic acid",C30H48O4,1.15
+73674,"methyl 3-[(4-methoxy-6-methyl-1,3,5-triazin-2-yl)carbamoylsulfamoyl]thiophene-2-carboxylate",C12H13N5O6S2,1.58
+73981,magnesium dihydroxide,H2MgO2,2.36
+76452,tris(4-nonylphenyl) phosphite,C45H69O3P,0.98
+80801,"2,6-dibromo-4-[2-(3-bromo-4-hydroxyphenyl)propan-2-yl]phenol",C15H13Br3O2,1.873
+82238,Unknown_82238,BrI,4.3
+84098,"(5-cyclopropyl-1,2-oxazol-4-yl)-[2-methylsulfonyl-4-(trifluoromethyl)phenyl]methanone",C15H12F3NO4S,1.59
+86132,"2-(4-chlorophenyl)-3-cyclopropyl-1-(1,2,4-triazol-1-yl)butan-2-ol",C15H18ClN3O,1.25
+86137,5-(methoxymethyl)-2-(4-methyl-5-oxo-4-propan-2-yl-1H-imidazol-2-yl)pyridine-3-carboxylic acid,C15H19N3O4,1.39
+86173,"1-[[2-[2-chloro-4-(4-chlorophenoxy)phenyl]-4-methyl-1,3-dioxolan-2-yl]methyl]-1,2,4-triazole",C19H17Cl2N3O3,1.5
+86222,"ethyl 2-chloro-3-[2-chloro-5-[4-(difluoromethyl)-3-methyl-5-oxo-1,2,4-triazol-1-yl]-4-fluorophenyl]propanoate",C15H14Cl2F3N3O3,1.457
+86354,N-[(4-tert-butylphenyl)methyl]-4-chloro-3-ethyl-1-methylpyrazole-5-carboxamide,C18H24ClN3O,1.0214
+86369,"N-[2,4-dichloro-5-[4-(difluoromethyl)-3-methyl-5-oxo-1,2,4-triazol-1-yl]phenyl]methanesulfonamide",C11H10Cl2F2N4O3S,1.21
+86412,"S-methyl 1,2,3-benzothiadiazole-7-carbothioate",C8H6N2OS2,3
+86429,"N-(4-fluorophenyl)-N-propan-2-yl-2-[[5-(trifluoromethyl)-1,3,4-thiadiazol-2-yl]oxy]acetamide",C14H13F4N3O2S,1.312
+91497,"4,6,6,7,8,8-hexamethyl-1,3,4,7-tetrahydrocyclopenta[g]isochromene",C18H26O,1.017
+91650,"4,6-dimethyl-N-phenylpyrimidin-2-amine",C12H13N3,1.15
+91655,"diethoxy-sulfanylidene-(1,2,2,2-tetrachloroethoxy)-lambda5-phosphane",C6H11Cl4O3PS,1.41
+91688,"4,5-dichloro-2-octyl-1,2-thiazol-3-one",C11H17Cl2NOS,1.28
+91731,"3-chloro-N-[3-chloro-2,6-dinitro-4-(trifluoromethyl)phenyl]-5-(trifluoromethyl)pyridin-2-amine",C13H4Cl2F6N4O4,1.259
+91751,"1-(4-methoxy-6-methyl-1,3,5-triazin-2-yl)-3-[2-(3,3,3-trifluoropropyl)phenyl]sulfonylurea",C15H16F3N5O4S,1.45
+91757,"3-S,5-S-dimethyl 2-(difluoromethyl)-4-(2-methylpropyl)-6-(trifluoromethyl)pyridine-3,5-dicarbothioate",C15H16F5NO2S2,1.413
+91766,"N-[[4-[2-chloro-4-(trifluoromethyl)phenoxy]-2-fluorophenyl]carbamoyl]-2,6-difluorobenzamide",C21H11ClF6N2O3,1.57
+91776,"methyl 2-(difluoromethyl)-5-(4,5-dihydro-1,3-thiazol-2-yl)-4-(2-methylpropyl)-6-(trifluoromethyl)pyridine-3-carboxylate",C16H17F5N2O2S,1.3777
+91778,4-bromo-2-(4-chlorophenyl)-1-(ethoxymethyl)-5-(trifluoromethyl)pyrrole-3-carbonitrile,C15H11BrClF3N2O,0.543
+92425,"2-(7-fluoro-3-oxo-4-prop-2-ynyl-1,4-benzoxazin-6-yl)-4,5,6,7-tetrahydroisoindole-1,3-dione",C19H15FN2O4,1.5136
+92431,prop-2-ynyl (2R)-2-[4-[(5-chloro-3-fluoro-2-pyridinyl)oxy]phenoxy]propanoate,C17H13ClFNO4,1.37
+92839,1-phenoxypropan-2-ol,C9H12O2,1.0622
+93357,"trans-[(S)-cyano-(3-phenoxyphenyl)methyl] (1R,3R)-3-(2,2-dichloroethenyl)-2,2-dimethylcyclopropane-1-carboxylate",C22H19Cl2NO3,1.28
+93541,"N-[[3-chloro-4-[1,1,2-trifluoro-2-(trifluoromethoxy)ethoxy]phenyl]carbamoyl]-2,6-difluorobenzamide",C17H9ClF8N2O4,1.66
+104752,Unknown_104752,H2O,1.2138
+104926,"[cyano-(4-fluoro-3-phenoxyphenyl)methyl] 3-(2,2-dichloroethenyl)-2,2-dimethylcyclopropane-1-carboxylate",C22H18Cl2FNO3,1.34
+107720,"methyl (4aS)-7-chloro-2-[methoxycarbonyl-[4-(trifluoromethoxy)phenyl]carbamoyl]-3,5-dihydroindeno[1,2-e][1,3,4]oxadiazine-4a-carboxylate",C22H17ClF3N3O7,1.44
+117971,"1,5-di(propan-2-yl)naphthalene",C16H20,0.96
+118193,(4-methylcyclohexyl)methanol,C8H16O,0.9074
+123325,potassium oxido(oxo)borane,BKO2,2.3
+123591,"(C60-Ih)[5,6]fullerene",C60,1.72
+123622,"(2,5-dioxo-3-prop-2-ynylimidazolidin-1-yl)methyl 2,2-dimethyl-3-(2-methylprop-1-enyl)cyclopropane-1-carboxylate",C17H22N2O4,1.1
+123627,2-(4-chlorophenyl)-3-ethyl-5-oxopyridazine-4-carboxylic acid,C13H11ClN2O3,1.44
+125468,(E)-2-methylbut-2-enoic acid,C5H8O2,0.9641
+145326,sodium oxido(oxo)borane,BNaO2,2.46
+153974,"4-(4-tert-butyl-2-ethoxyphenyl)-2-(2,6-difluorophenyl)-4,5-dihydro-1,3-oxazole",C21H23F2NO2,1.24
+162263,dipotassium;sulfide,K2S,1.74
+167155,trizinc diborate,B2O6Zn3,3.64
+176879,propan-2-yl N-(2-methoxy-5-phenylanilino)carbamate,C17H20N2O3,1.31
+213029,"N,N-diethyl-2-[(4-methylphenyl)methoxy]ethanamine;hydrochloride",C14H24ClNO,1.0596
+213032,"3-anilino-5-methyl-5-(4-phenoxyphenyl)-1,3-oxazolidine-2,4-dione",C22H18N2O4,1.31
+222285,"(2S,3R)-butane-1,2,3,4-tetrol",C4H10O4,1.451
+224478,lithium fluoride,FLi,2.64
+231496,2-chloroethylbenzene,C8H9Cl,1.069
+237332,5-(hydroxymethyl)furan-2-carbaldehyde,C6H6O3,1.2062
+253877,potassium bromide,BrK,2.74

@@ -1,0 +1,25 @@
+# Copyrighted research papers (cannot distribute)
+*.pdf
+
+# Binary Excel files (CSV equivalents tracked instead)
+*.xlsx
+
+# Model artifacts (regenerate with train_model_LOOCV_GPRbound.py)
+*.pkl
+
+# Intermediate PubChem scraping files
+PubChem_*_Raw.csv
+PubChem_CID_Scanned.csv
+PubChem_5000_*.csv
+PubChem_1_150000_Raw.csv
+
+# Deprecated code
+python_old/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Claude Code local settings
+.claude/

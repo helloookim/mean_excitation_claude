@@ -1,0 +1,162 @@
+Name,Formula,State,Density,I_exp,Source
+Water,H2O,gas,0.0008,70.9,Haque 1991
+Water,H2O,liquid,1.0,75.4,Haque 1991
+Methanol,CH3OH,gas,0.0013,58.4,Haque 1991
+Methanol,CH3OH,liquid,0.792,67.4,Haque 1991
+Ethanol,C2H5OH,gas,0.0019,62.8,Haque 1991
+Ethanol,C2H5OH,liquid,0.789,65.9,Haque 1991
+Propanol,C3H8O,gas,0.0024,54.1,Haque 1991
+Propanol,C3H8O,liquid,0.803,62.5,Haque 1991
+Pentane,C5H12,gas,0.0029,50.0,Haque 1991
+Pentane,C5H12,liquid,0.626,56.6,Haque 1991
+Cyclohexane,C6H12,gas,0.0034,48.1,Haque 1991
+Cyclohexane,C6H12,liquid,0.779,62.4,Haque 1991
+Heptane,C7H16,gas,0.0041,52.1,Haque 1991
+Heptane,C7H16,liquid,0.684,55.3,Haque 1991
+Octane,C8H18,gas,0.0047,53.4,Haque 1991
+Octane,C8H18,liquid,0.703,57.7,Haque 1991
+Acetone,C3H6O,liquid,0.79,64.2,Seltzer 1982
+Acetylene,C2H2,gas,0.0011,58.2,Seltzer 1982
+Adenine,C5H5N5,solid,1.35,71.4,Seltzer 1982
+Alanine,C3H7NO2,solid,1.42,71.9,Seltzer 1982
+Aluminum oxide,Al2O3,solid,3.97,145.2,Seltzer 1982
+Amber,C10H16O,solid,1.1,63.2,Seltzer 1982
+Ammonia,NH3,gas,0.000826,53.7,Seltzer 1982
+Aniline,C6H5NH2,liquid,1.02,66.2,Seltzer 1982
+Anthracene,C14H10,solid,1.28,69.5,Seltzer 1982
+Bakelite,C43H38O7,solid,1.25,72.4,Seltzer 1982
+Barium fluoride,BaF2,solid,4.89,375.9,Seltzer 1982
+Barium sulfate,BaSO4,solid,4.5,285.7,Seltzer 1982
+Benzene,C6H6,liquid,0.879,63.4,Seltzer 1982
+Beryllium oxide,BeO,solid,3.01,93.2,Seltzer 1982
+Bismuth germanium oxide,Bi4Ge3O12,solid,7.13,534.1,Seltzer 1982
+Boron carbide,B4C,solid,2.52,84.7,Seltzer 1982
+Boron oxide,B2O3,solid,1.81,99.6,Seltzer 1982
+Butane,C4H10,gas,0.00249,48.3,Seltzer 1982
+n-butyl alcohol,C4H9OH,liquid,0.81,59.9,Seltzer 1982
+Cadmium telluride,CdTe,solid,6.2,539.3,Seltzer 1982
+Cadmium tungstate,CdWO4,solid,7.9,468.3,Seltzer 1982
+Calcium fluoride,CaF2,solid,3.18,166.0,Seltzer 1982
+Calcium oxide,CaO,solid,3.3,176.1,Seltzer 1982
+Calcium carbonate,CaCO3,solid,2.8,136.4,Seltzer 1982
+Calcium sulfate,CaSO4,solid,2.96,152.3,Seltzer 1982
+Calcium tungstate,CaWO4,solid,6.06,395.0,Seltzer 1982
+Carbon dioxide,CO2,gas,0.00184,85.0,Seltzer 1982
+Carbon tetrachloride,CCl4,liquid,1.59,166.3,Seltzer 1982
+Cellulose acetate,C6H10O5,solid,1.42,77.6,Seltzer 1982
+Cellulose acetate butyrate,C15H22O8,solid,1.2,74.6,Seltzer 1982
+Cellulose nitrate,C6H7.7O9.6N2.3,solid,1.49,87.0,Seltzer 1982
+Cesium fluoride,CsF,solid,4.12,440.7,Seltzer 1982
+Cesium iodide,CsI,solid,4.51,553.1,Seltzer 1982
+Chlorobenzene,C6H5Cl,liquid,1.11,89.1,Seltzer 1982
+Chloroform,CHCl3,liquid,1.48,156.0,Seltzer 1982
+Cyclohexane,C6H12,liquid,0.779,56.4,Seltzer 1982
+"1,2-dichlorobenzene",C6H4Cl2,solid,1.31,106.5,Seltzer 1982
+Dichlorodiethyl ether,C4Cl2H8O,solid,1.22,103.3,Seltzer 1982
+"1,2-dichloroethane",C2H4Cl2,solid,1.23,111.9,Seltzer 1982
+Diethyl ether,C4H10O,liquid,0.714,60.0,Seltzer 1982
+"N,N-dimethyl formamide",C3H6ONH,liquid,0.949,66.6,Seltzer 1982
+Dimethyl sulfoxide,C2H6SO,liquid,1.1,98.6,Seltzer 1982
+Ethane,C2H6,gas,0.00125,45.4,Seltzer 1982
+Ethyl alcohol,C2H5OH,liquid,0.789,62.9,Seltzer 1982
+Ethyl cellulose,C12H22O5,solid,1.13,69.3,Seltzer 1982
+Ethylene,C2H4,gas,0.00118,50.7,Seltzer 1982
+Ferric oxide,Fe2O3,solid,5.2,227.3,Seltzer 1982
+Ferroboride,FeB,solid,7.15,261.0,Seltzer 1982
+Ferrous oxide,FeO,solid,5.7,248.6,Seltzer 1982
+Freon-12,CF2Cl2,gas,1.12,143.0,Seltzer 1982
+Freon-12B2,CF2Br2,solid,1.8,284.9,Seltzer 1982
+Freon-13,CF3Cl,gas,0.95,126.6,Seltzer 1982
+Freon-13B1,CF3Br,gas,1.5,210.5,Seltzer 1982
+Freon-13I1,CF3I,gas,1.8,293.5,Seltzer 1982
+Gadolinium oxysulfide,Gd2O2S,solid,7.44,493.3,Seltzer 1982
+Gallium arsenide,GaAs,solid,5.31,384.9,Seltzer 1982
+"Glucose, dextrose",C6H12O6H2O,solid,1.54,77.2,Seltzer 1982
+Glutamine,C5H10N2O3,solid,1.46,73.3,Seltzer 1982
+Glycerol,C3H5O3H3,liquid,1.26,72.6,Seltzer 1982
+Guanine,C5H5N5O,solid,1.58,75.0,Seltzer 1982
+"Gypsum, plaster of paris",CaSO4H4O2,solid,2.32,129.7,Seltzer 1982
+N-heptane,C7H16,liquid,0.683,54.4,Seltzer 1982
+N-Hexane,C6H14,liquid,0.66,54.0,Seltzer 1982
+Kapton,C22H10N2O5,solid,1.42,79.6,Seltzer 1982
+Lanthanum oxybromide,LaOBr,solid,6.28,439.7,Seltzer 1982
+Lanthanum oxysulfide,La2OS,solid,5.86,421.2,Seltzer 1982
+Lead oxide,PbO,solid,9.53,766.7,Seltzer 1982
+Lithium amide,LiNH2,solid,1.18,55.5,Seltzer 1982
+Lithium carbonate,Li2CO3,solid,2.11,87.9,Seltzer 1982
+Lithium fluoride,LiF,solid,2.64,94.0,Seltzer 1982
+Lithium hydride,LiH,solid,0.82,36.5,Seltzer 1982
+Lithium oxide,Li2O,solid,2.01,73.6,Seltzer 1982
+Lithium iodide,LiI,solid,3.49,485.1,Seltzer 1982
+Lithium tetraborate,Li2B4O7,solid,2.44,94.6,Seltzer 1982
+Magnesium carbonate,MgCO3,solid,2.96,118.0,Seltzer 1982
+Magnesium fluoride,MgF2,solid,3.0,134.3,Seltzer 1982
+Magnesium oxide,MgO,solid,3.58,143.8,Seltzer 1982
+Magnesium tetraborate,MgB4O7,solid,2.53,108.3,Seltzer 1982
+Mercuric iodide,HgI2,solid,6.36,684.5,Seltzer 1982
+Methane,CH4,gas,0.000667,41.7,Seltzer 1982
+Methanol,CH3OH,liquid,0.791,67.6,Seltzer 1982
+Napthalene,C10H8,solid,1.15,68.4,Seltzer 1982
+Nitrobenzene,C6H5NO2,liquid,1.2,75.8,Seltzer 1982
+Nitrous oxide,N2O,gas,0.00183094,84.9,Seltzer 1982
+"Nylon, type 6",C6H11ON,solid,1.14,63.9,Seltzer 1982
+"Nylon, type 6/10",C8H15ON,solid,1.14,63.2,Seltzer 1982
+"Nylon, type 11",C11H21ON,solid,1.43,61.6,Seltzer 1982
+Octane,C8H18,liquid,0.703,54.7,Seltzer 1982
+Paraffin wax,C25H52,solid,0.93,55.9,Seltzer 1982
+N-pentane,C5H12,liquid,0.626,53.6,Seltzer 1982
+Plutonium dioxide,PuO2,solid,11.5,746.5,Seltzer 1982
+Polyacrylonitrile,C3H3N,solid,1.17,69.6,Seltzer 1982
+Polycarbonate,C16H14O3,solid,1.2,73.1,Seltzer 1982
+Polychlorostyrene,C17H18Cl2,solid,1.3,81.7,Seltzer 1982
+Polyethylene,C2H4,solid,0.94,57.4,Seltzer 1982
+Mylar,C10H8O4,solid,1.4,78.7,Seltzer 1982
+Polymethyl methacrylate,C5H8O2,solid,1.19,74.0,Seltzer 1982
+Polyoxymethylene,CH2O,solid,1.43,77.4,Seltzer 1982
+Polypropylene,C3H5,solid,0.9,56.5,Seltzer 1982
+Polystyrene,C8H8,solid,1.06,68.7,Seltzer 1982
+Teflon,C2F4,solid,2.2,99.1,Seltzer 1982
+Polytrifluorochloroethylene,C2F3Ck,solid,2.1,120.7,Seltzer 1982
+Polyvinyl acetate,C4H6O2,solid,1.19,73.7,Seltzer 1982
+,C2H3OH,solid,1.3,69.7,Seltzer 1982
+,C8H13O2,solid,1.12,67.2,Seltzer 1982
+,C2H3Cl,solid,1.3,108.2,Seltzer 1982
+,C2H2Cl2,solid,1.7,134.3,Seltzer 1982
+,C2H2F2,solid,1.76,88.8,Seltzer 1982
+,C6H9NO,solid,1.25,67.7,Seltzer 1982
+,KI,solid,3.13,431.9,Seltzer 1982
+,K2O,solid,2.32,189.9,Seltzer 1982
+,C3H8,gas,0.00188,47.1,Seltzer 1982
+,C3H8,liquid,0.43,52.0,Seltzer 1982
+,C3H7OH,liquid,0.804,61.1,Seltzer 1982
+,C5H5N,liquid,0.981,66.2,Seltzer 1982
+,C4H8,solid,0.92,56.5,Seltzer 1982
+,C5H8,solid,0.92,59.8,Seltzer 1982
+,C4H5Cl,solid,1.23,93.0,Seltzer 1982
+,SiO2,solid,2.32,139.2,Seltzer 1982
+,AgBr,solid,6.47,486.6,Seltzer 1982
+,AgCl,solid,5.56,398.4,Seltzer 1982
+,AgI,solid,6.01,543.5,Seltzer 1982
+,Na2CO3,solid,2.53,125.0,Seltzer 1982
+,NaI,solid,3.67,452.0,Seltzer 1982
+,Na2O,solid,2.27,148.8,Seltzer 1982
+,NaNO3,solid,2.26,114.6,Seltzer 1982
+,C14H12,solid,0.97,67.7,Seltzer 1982
+,C12H22O11,solid,1.58,77.5,Seltzer 1982
+,C18H10,solid,1.23,71.7,Seltzer 1982
+,C2Cl4,liquid,1.63,159.2,Seltzer 1982
+,TlCl,solid,7.0,690.3,Seltzer 1982
+,TiO2,solid,4.26,179.5,Seltzer 1982
+,C7H8,liquid,0.867,62.5,Seltzer 1982
+,C2HCl3,liquid,1.46,148.1,Seltzer 1982
+,C6H15PO4,liquid,1.07,81.2,Seltzer 1982
+,WF6,gas,2.4,354.4,Seltzer 1982
+,UC2,solid,11.3,752.0,Seltzer 1982
+,UC,solid,13.6,862.0,Seltzer 1982
+,UO2,solid,11.0,720.6,Seltzer 1982
+,CON2H4,solid,1.32,72.8,Seltzer 1982
+,C5H11NO2,solid,1.23,67.7,Seltzer 1982
+,C5H2F8,solid,1.8,98.6,Seltzer 1982
+,H2O,liquid,1.0,75.0,Seltzer 1982
+,H2O,gas,0.000756,71.6,Seltzer 1982
+,C8H10,liquid,0.87,61.8,Seltzer 1982
