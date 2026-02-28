@@ -11,7 +11,7 @@ import warnings
 warnings.filterwarnings("ignore")
 
 BASE_DIR = os.getcwd()
-CLEANED_FILE = os.path.join(BASE_DIR, "train_data_cleaned.csv")
+CLEANED_FILE = os.path.join(BASE_DIR, "train_data_cleaned_NISTupdate.csv")
 PLOT_FILE = os.path.join(BASE_DIR, "Figure_2_Equation_Parity_Plot.png")
 
 # ==========================================

@@ -13,7 +13,7 @@ warnings.filterwarnings("ignore")
 # 0. File Paths & Database
 # ==========================================
 BASE_DIR = os.getcwd()
-CLEANED_FILE = os.path.join(BASE_DIR, "train_data_cleaned.csv")
+CLEANED_FILE = os.path.join(BASE_DIR, "train_data_cleaned_NISTupdate.csv")
 MODEL_FILE = os.path.join(BASE_DIR, "gpr_model_final.pkl")
 SCALER_FILE = os.path.join(BASE_DIR, "scaler_final.pkl")
 

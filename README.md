@@ -60,7 +60,7 @@ The equation was **not assumed a priori**. It was discovered through a three-sta
 
 ### Stage 1: Gaussian Process Regression (GPR) Model
 
-A physics-informed GPR model was trained on **162 experimentally measured compounds** (from `train_data_cleaned.csv`) using a **residual learning** strategy. Instead of predicting $I$ directly, the model learns the **correction factor** $f = I_{\text{exp}} / I_{\text{Bragg}}$, ensuring predictions remain anchored to known physics.
+A physics-informed GPR model was trained on **161 experimentally measured compounds** (from `train_data_cleaned_NISTupdate.csv`) using a **residual learning** strategy. Instead of predicting $I$ directly, the model learns the **correction factor** $f = I_{\text{exp}} / I_{\text{Bragg}}$, ensuring predictions remain anchored to known physics.
 
 **Model details** (implemented in `train_model_LOOCV_GPRbound.py`):
 - Kernel: Bounded Matérn($\nu = 2.5$) + WhiteKernel
@@ -96,29 +96,31 @@ The top 4 SHAP features were fed into an evolutionary symbolic regression algori
 
 Notably, the algorithm selected **density alone** over the more complex valence electron density, demonstrating that bulk density is a sufficient proxy for the condensed-matter correction at this level of accuracy.
 
-**Training data** (`train_data_cleaned.csv`): 161 compounds spanning elements, gases, alkanes, alkenes, aromatics, halogenated compounds, polymers, inorganic oxides/halides, and biological tissues. Sources: ICRU Report 37, NIST ESTAR, Seltzer & Berger (1982), Haque & Nokjoo (1991).
+**Training data** (`train_data_cleaned_NISTupdate.csv`): 161 compounds spanning elements, gases, alkanes, alkenes, aromatics, halogenated compounds, polymers, inorganic oxides/halides, and biological tissues. Sources: ICRU Report 37, NIST ESTAR, Seltzer & Berger (1982), Haque & Nokjoo (1991).
+
+**Data validation:** All 145 Seltzer (1982) compounds were cross-checked against NIST ESTAR (which implements ICRU Report 37 values). Of these, 140 matched exactly. Five corrections were applied: Nitrous oxide density (0.00483 $\to$ 0.00183 g/cm$^3$), Freon-13 density (0.93 $\to$ 0.95 g/cm$^3$), Lanthanum oxysulfide $I$ (456.2 $\to$ 421.2 eV), Polypropylene $I$ (59.2 $\to$ 56.5 eV), and Magnesium tetraborate $I$ (108.0 $\to$ 108.3 eV). This confirms that the Seltzer (1982) data are nearly identical to the current NIST/ICRU reference values and can be used as a reliable reference. The corrected dataset (`train_data_cleaned_NISTupdate.csv`) is used for model training.
 
 ---
 
 ## Project Pipeline
 
 ```
-                        ┌─────────────────────────┐
-                        │   Manual_entry.csv       │  Raw literature data
-                        │   (ICRU, NIST, Seltzer)  │  (~178 rows)
-                        └───────────┬─────────────┘
+                        ┌──────────────────────────────┐
+                        │ train_data_cleaned_NISTupdate │  NIST-validated training data
+                        │ .csv (161 compounds)          │  (Seltzer + Haque, 5 NIST fixes)
+                        └───────────┬──────────────────┘
                                     │
                     ┌───────────────▼────────────────┐
-                    │  train_model_LOOCV_GPRbound.py  │  Data cleaning + GPR training
-                    └──┬─────────────┬──────────────┘
-                       │             │
-              ┌────────▼───┐  ┌──────▼──────────┐
-              │ train_data_ │  │ gpr_model_final │
-              │ cleaned.csv │  │ .pkl + scaler_  │
-              │ (162 cmpds) │  │ final.pkl       │
-              └──────┬─────┘  └──────┬──────────┘
-                     │               │
-         ┌───────────▼───┐   ┌───────▼──────────────┐
+                    │  train_model_LOOCV_GPRbound.py  │  GPR training
+                    └──┬────────────────────────────┘
+                       │
+              ┌────────▼──────────┐
+              │ gpr_model_final   │
+              │ .pkl + scaler_    │
+              │ final.pkl         │
+              └──────┬────────────┘
+                     │
+         ┌───────────▼───┐   ┌──────────────────────┐
          │    SHAP.py     │   │   run_inference.py    │◄── PubChem_Night_Dataset
          │ (Explainability│   │ (High-Throughput      │    _Optimized.csv
          │  Analysis)     │   │  Screening)           │
@@ -208,7 +210,7 @@ All scripts are standalone and should be run from the project root directory.
 python train_model_LOOCV_GPRbound.py
 ```
 
-**Input:** `Manual_entry.csv` (auto-cleaned to `train_data_cleaned.csv`)
+**Input:** `train_data_cleaned_NISTupdate.csv` (NIST-validated training data)
 **Output:** `gpr_model_final.pkl`, `scaler_final.pkl`, `Figure_1_LOOCV_Parity_Plot_Bounded.png`
 
 ### 2. Run SHAP Explainability Analysis
@@ -288,7 +290,7 @@ python geant4_batch_automator.py
 |:---|:---|:---|
 | **ICRU Report 37** | Stopping powers for protons and alpha particles | $I$-values for standard compounds and tissues |
 | **NIST ESTAR** | Electron stopping power database | Elemental $I$-values and select compounds |
-| **Seltzer & Berger (1982)** | Collision stopping power evaluation | Primary source for 130+ compounds |
+| **Seltzer & Berger (1982)** | Collision stopping power evaluation | Primary source for 130+ compounds (validated against NIST ESTAR; nearly identical to ICRU values) |
 | **Haque & Nokjoo (1991)** | Stopping power for alpha particles in organics | Gas/liquid phase pairs for phase-effect study |
 | **PubChem REST API** | Molecular formula + density | High-throughput screening candidates |
 
@@ -332,13 +334,15 @@ tqdm
 ├── plot_equation_parity.py            # Figure 2: Equation parity plot
 ├── plot_topological_ashby.py          # Figure 3: Topological Ashby map
 ├── Manual_entry.csv                   # Raw training data (with missing values)
-├── train_data_cleaned.csv             # Cleaned training data (162 compounds)
+├── train_data_cleaned.csv             # Cleaned training data (original Seltzer values)
+├── train_data_cleaned_NISTupdate.csv  # NIST-validated training data (5 corrections, used for training)
 ├── gpr_model_final.pkl                # Serialized GPR model
 ├── scaler_final.pkl                   # Serialized StandardScaler
 ├── PubChem_Night_Dataset_Optimized.csv # Scraped PubChem candidates
 ├── Phase2_Inference_Results.csv       # Full inference results
 ├── Geant4_Batch_Targets_Top50.csv     # Selected Geant4 simulation targets
 ├── python_old/                        # Deprecated earlier iterations
+├── test/NIST_ESTAR_I_values.csv        # NIST ESTAR reference data (278 materials)
 └── test/                              # DFT search results and notes
 ```
 

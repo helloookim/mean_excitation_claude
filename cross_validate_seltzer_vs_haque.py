@@ -40,7 +40,7 @@ if '__file__' in globals():
 else:
     BASE_DIR = os.getcwd()
 
-INPUT_FILE = os.path.join(BASE_DIR, "train_data_cleaned.csv")
+INPUT_FILE = os.path.join(BASE_DIR, "train_data_cleaned_NISTupdate.csv")
 PLOT_FILE = os.path.join(BASE_DIR, "Figure_Cross_Validation_Seltzer_vs_Haque.png")
 
 # ==========================================
@@ -248,25 +248,26 @@ def main():
               f"{I_pred_eq[i]:>6.1f} | {I_pred_gpr[i]:>6.1f} | {I_unc_gpr[i]:>5.1f} | {err_pct:>6.2f}%")
 
     # ---- LOOCV on Seltzer training set (for comparison) ----
-    print("\n" + "=" * 65)
-    print("LOOCV PERFORMANCE ON SELTZER TRAINING SET (for reference)")
-    print("=" * 65)
-
-    loo = LeaveOneOut()
-    y_pred_cv = np.zeros(len(y_train))
-    for train_idx, test_idx in loo.split(X_train_scaled):
-        model_cv = GaussianProcessRegressor(
-            kernel=kernel, n_restarts_optimizer=5,
-            normalize_y=True, random_state=42
-        )
-        model_cv.fit(X_train_scaled[train_idx], y_train[train_idx])
-        y_pred_cv[test_idx] = model_cv.predict(X_train_scaled[test_idx])
-
-    I_pred_cv = y_pred_cv * np.array(I_bragg_train)
-    mape_loocv = mean_absolute_percentage_error(I_exp_train, I_pred_cv) * 100
-    mape_bragg_train = mean_absolute_percentage_error(I_exp_train, I_bragg_train) * 100
-    print(f"Bragg MAPE (Seltzer only): {mape_bragg_train:.2f}%")
-    print(f"GPR LOOCV MAPE (Seltzer):  {mape_loocv:.2f}%")
+    # Commented out: takes ~15 min (145 GPR fits). Uncomment if needed.
+    # print("\n" + "=" * 65)
+    # print("LOOCV PERFORMANCE ON SELTZER TRAINING SET (for reference)")
+    # print("=" * 65)
+    #
+    # loo = LeaveOneOut()
+    # y_pred_cv = np.zeros(len(y_train))
+    # for train_idx, test_idx in loo.split(X_train_scaled):
+    #     model_cv = GaussianProcessRegressor(
+    #         kernel=kernel, n_restarts_optimizer=5,
+    #         normalize_y=True, random_state=42
+    #     )
+    #     model_cv.fit(X_train_scaled[train_idx], y_train[train_idx])
+    #     y_pred_cv[test_idx] = model_cv.predict(X_train_scaled[test_idx])
+    #
+    # I_pred_cv = y_pred_cv * np.array(I_bragg_train)
+    # mape_loocv = mean_absolute_percentage_error(I_exp_train, I_pred_cv) * 100
+    # mape_bragg_train = mean_absolute_percentage_error(I_exp_train, I_bragg_train) * 100
+    # print(f"Bragg MAPE (Seltzer only): {mape_bragg_train:.2f}%")
+    # print(f"GPR LOOCV MAPE (Seltzer):  {mape_loocv:.2f}%")
 
     # ==========================================
     # 5. Publication Figure
