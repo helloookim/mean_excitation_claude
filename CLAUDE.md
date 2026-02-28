@@ -14,7 +14,7 @@ I_pred = I_Bragg * (density + 0.766)^(1/16)
 
 Only two inputs needed: chemical formula (for I_Bragg) and bulk density. The 1/16 exponent was independently discovered three times (before data quality fixes, after data quality fixes, and after NIST cross-validation corrections on 2026-02-28), confirming it is genuine physics rather than a data artifact.
 
-Training data: 161 compounds from Seltzer & Berger (1982) and Haque & Nokjoo (1991) in `train_data_cleaned_NISTupdate.csv`.
+Training data: 161 compounds from Seltzer & Berger (1982) and Haque & Nokjoo (1991) in `train_data_cleaned_NISTupdate.csv`. Extended pipeline: 174 compounds (161 molecular + 28 NIST tissue compositions) in `train_model_with_tissues.py`.
 
 **Data validation:** Seltzer (1982) I-values and densities were cross-checked against NIST ESTAR (ICRU Report 37). Of 145 Seltzer compounds, 140 match exactly. Five corrections were applied in `train_data_cleaned_NISTupdate.csv`: Nitrous oxide density (0.00483→0.00183), Freon-13 density (0.93→0.95), Lanthanum oxysulfide I-value (456.2→421.2 eV), Polypropylene I-value (59.2→56.5 eV), Magnesium tetraborate I-value (108.0→108.3 eV). The original `train_data_cleaned.csv` is preserved for reproducibility.
 
@@ -43,6 +43,8 @@ python geant4_batch_automator.py                 # Geant4 batch runner (needs co
 
 # Validation & analysis
 python cross_validate_seltzer_vs_haque.py         # Train Seltzer-only, predict Haque (cross-source)
+python validate_tissues_NIST.py                   # Equation validation on 27 NIST tissue compositions
+python train_model_with_tissues.py                # GPR LOOCV on 174 compounds (molecular + tissues)
 python compare_seltzer_nist.py                    # Cross-check Seltzer data against NIST ESTAR
 python find_nist_only.py                          # Find NIST compounds not in training set
 
@@ -63,6 +65,8 @@ The `atomic_db` dictionary (~35 elements with Z, A, I, Pauling electronegativity
 - `cross_validate_seltzer_vs_haque.py` (also includes Br)
 - `cluster_and_sample_top50.py`
 - `plot_equation_parity.py`, `plot_topological_ashby.py`
+- `validate_tissues_NIST.py` (uses `atomic_db_by_Z` indexed by atomic number, includes Ce Z=58)
+- `train_model_with_tissues.py` (uses both formula-based and Z:wt-based feature extractors, includes Ce Z=58)
 
 The 6 GPR input features computed by `calculate_features()`:
 
@@ -89,6 +93,8 @@ Note: The closed-form equation only uses features 1 and 2 (I_Bragg and Density).
 | `Phase2_Inference_Results.csv` | Inference output sorted by predicted I | + Predicted_I_value, Uncertainty_eV, I_Bragg |
 | `Geant4_Batch_Targets_Top50.csv` | Geant4 simulation targets | + Structural_Group, AI_Predicted_I_eV |
 | `I_comparison/*.xlsx` | Literature I-values for baseline comparison (gitignored) | Name, Formula, State, Density, I_value, Source |
+| `Figure_Tissue_Validation.png` | Equation vs Bragg parity on 27 NIST tissues | -- |
+| `Figure_LOOCV_With_Tissues.png` | GPR LOOCV on 174 combined compounds, per-tissue bars | -- |
 
 ## Pipeline Data Flow
 
@@ -131,7 +137,9 @@ Rate limit ~5 req/sec. Optimized scraper uses `requests.Session` with retry logi
 
 ## Publication Status & Submission Roadmap
 
-**Target journal:** npj Computational Materials (primary), Nature Communications (stretch)
+**Target journal:** Physics in Medicine & Biology (PMB, IOP) — JCR Q1, Radiology/Nuclear Medicine/Medical Imaging (rank ~42/212, percentile 79.2%). Backup: Medical Physics. Previous target (npj Computational Materials) deprioritized in favor of proton therapy narrative.
+
+**Proton therapy pivot (2026-02-28):** Analysis in `plan/Proton_Therapy_Pivot_Analysis.md`. Clinical angle (proton range uncertainty from I-value errors) is stronger than space shielding narrative. Estimated 60-70% acceptance probability at PMB vs 30-40% at npj CompMat.
 
 **Equation robustness (confirmed 2026-02-28):** The symbolic equation `(rho + 0.766)^(1/16)` was re-derived on `train_data_cleaned_NISTupdate.csv` and reproduced identically (same constant, same exponent, MAPE 2.84% vs 2.80% on original data). This is the third independent confirmation.
 
@@ -139,14 +147,19 @@ Rate limit ~5 req/sec. Optimized scraper uses `requests.Session` with retry logi
 
 **Cross-source validation (2026-02-28, NIST-corrected data):** Train on Seltzer (133 compounds) → predict Haque (16 held-out compounds): Bragg MAPE 6.62%, Topological Equation MAPE 5.12%, GPR MAPE 4.35%.
 
-**Simulated peer review:** Full simulated review with 3 reviewer archetypes and prioritized to-do list is in `plan/Simulated_Review_and_ToDo.md`.
+**Tissue validation — Phase 0 GO (2026-03-01):**
+- Equation-only on 27 NIST tissues (`validate_tissues_NIST.py`): Bragg MAPE 6.26%, **Equation MAPE 3.21%** → GO for PMB (< 4% threshold).
+- GPR LOOCV on 174 combined compounds (`train_model_with_tissues.py`): **Tissue MAPE 1.02%** (exceptional, < 2% threshold). Soft tissues: Blood 0.3%, Brain 0.1%, Muscle 0.3%, Soft Tissue 0.0%. Proton range error at 20cm depth: GPR avg ~0.35mm vs Equation avg ~5.4mm.
+- Two-story structure: Story A (equation generalizes to unseen tissues at 3.21%), Story B (GPR achieves 1.02% when tissues included in training).
 
-**Critical gaps before submission (from simulated review):**
-1. No comparison against modern baselines (Thwaites 1983, Kamakura 2006, Sauer 2020 bond corrections) — only Bragg Rule
-2. No external validation of the symbolic equation on compounds outside the training set
-3. No uncertainty quantification (GPR error bars, calibration plot, top candidate uncertainty)
-4. Geant4 statistics insufficient (10k events, no error bars, 0.43% improvement likely within MC noise)
-5. Must cite Sauer et al. (2020) bond correction factors and Matias et al. (2024) RT-TDDFT as direct competitors
+**PMB red team review:** Full simulated review with 3 reviewer archetypes and 5-phase action plan in `plan/PMB_Review_Simulation_and_ToDo.md`. 23 specific concerns mapped to action items. Phase 0 (tissue validation) completed → proceed to Phase 1 (statistical rigor).
+
+**Remaining gaps before submission (from PMB red team review):**
+1. No comparison against modern baselines (Thwaites 1983, Kamakura 2006, Sauer bond corrections) — only Bragg Rule
+2. No ICRU 37 vs 90 sensitivity analysis
+3. No uncertainty quantification (calibration plot, bootstrap stability, k-fold CV)
+4. No Sternheimer density-effect connection analysis
+5. Must cite DECT approaches (Wohlfahrt et al.), Matias et al. (2024) RT-TDDFT, Tan & Liu (2026)
 
 **Reference PDFs available in `pdf/`:** Seltzer (1982), Thwaites (1983, 1987), Kamakura (2006), JPC/Sauer (2010), Sauer (1995), Matias/rival (2024), Powers (1980), Janni (1982), Jhanwar (1986), Porter (1995), Wilson (1981), Zeiss (1977), Tan & Liu (2026), NIST PRB.
 
