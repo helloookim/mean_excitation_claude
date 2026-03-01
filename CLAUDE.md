@@ -45,6 +45,7 @@ python geant4_batch_automator.py                 # Geant4 batch runner (needs co
 python cross_validate_seltzer_vs_haque.py         # Train Seltzer-only, predict Haque (cross-source)
 python validate_tissues_NIST.py                   # Equation validation on 27 NIST tissue compositions
 python train_model_with_tissues.py                # GPR LOOCV on 174 compounds (molecular + tissues)
+python sensitivity_ICRU37_vs_90.py                # ICRU 37 vs 90 sensitivity (C: 78→81 eV)
 python compare_seltzer_nist.py                    # Cross-check Seltzer data against NIST ESTAR
 python find_nist_only.py                          # Find NIST compounds not in training set
 
@@ -95,6 +96,7 @@ Note: The closed-form equation only uses features 1 and 2 (I_Bragg and Density).
 | `I_comparison/*.xlsx` | Literature I-values for baseline comparison (gitignored) | Name, Formula, State, Density, I_value, Source |
 | `Figure_Tissue_Validation.png` | Equation vs Bragg parity on 27 NIST tissues | -- |
 | `Figure_LOOCV_With_Tissues.png` | GPR LOOCV on 174 combined compounds, per-tissue bars | -- |
+| `Figure_ICRU37_vs_90_Sensitivity.png` | 3-panel ICRU sensitivity (shift vs C%, tissue errors, soft tissue bias) | -- |
 
 ## Pipeline Data Flow
 
@@ -154,12 +156,20 @@ Rate limit ~5 req/sec. Optimized scraper uses `requests.Session` with retry logi
 
 **PMB red team review:** Full simulated review with 3 reviewer archetypes and 5-phase action plan in `plan/PMB_Review_Simulation_and_ToDo.md`. 23 specific concerns mapped to action items. Phase 0 (tissue validation) completed → proceed to Phase 1 (statistical rigor).
 
+**ICRU 37 vs 90 sensitivity (2026-03-01, addresses R1-M3):**
+- `sensitivity_ICRU37_vs_90.py`: Only carbon changes (78→81 eV). All other elemental I-values identical.
+- Training MAPE: 2.89% (ICRU 37) → 3.56% (ICRU 90) — equation is moderately sensitive for carbon-rich compounds.
+- **Tissue MAPE: 3.21% (ICRU 37) → 3.29% (ICRU 90) — robust for tissues** (carbon only ~10% by weight).
+- Soft tissue systematic underestimation: signed error -3.57% (ICRU 37) → -3.05% (ICRU 90). ICRU 90 moves predictions in correct direction for all 15 soft tissues but does not eliminate bias. Residual ~3% undershoot reflects condensed-phase binding effects beyond the Bragg Rule.
+- ICRU 37 elemental I-values (Z=1-92) freely available from [NIST Table 1](https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html).
+
 **Remaining gaps before submission (from PMB red team review):**
 1. No comparison against modern baselines (Thwaites 1983, Kamakura 2006, Sauer bond corrections) — only Bragg Rule
-2. No ICRU 37 vs 90 sensitivity analysis
+2. ~~No ICRU 37 vs 90 sensitivity analysis~~ **DONE** (2026-03-01)
 3. No uncertainty quantification (calibration plot, bootstrap stability, k-fold CV)
 4. No Sternheimer density-effect connection analysis
 5. Must cite DECT approaches (Wohlfahrt et al.), Matias et al. (2024) RT-TDDFT, Tan & Liu (2026)
+6. Per-regime MAPE breakdown (gases / organics / heavy inorganics) — partially done in ICRU sensitivity script
 
 **Reference PDFs available in `pdf/`:** Seltzer (1982), Thwaites (1983, 1987), Kamakura (2006), JPC/Sauer (2010), Sauer (1995), Matias/rival (2024), Powers (1980), Janni (1982), Jhanwar (1986), Porter (1995), Wilson (1981), Zeiss (1977), Tan & Liu (2026), NIST PRB.
 

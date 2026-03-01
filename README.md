@@ -212,6 +212,17 @@ The equation halves the Bragg Rule error on tissues, demonstrating that the dens
 
 Using $\Delta R / R \approx 0.8 \cdot \Delta I / I$ (Andreo 2009), the equation's 3.21% tissue MAPE translates to approximately **5 mm range uncertainty at 20 cm depth** --- a meaningful improvement over the Bragg Rule's ~10 mm. Further improvement to sub-millimeter accuracy requires additional tissue-specific data (see `train_model_with_tissues.py` for supplementary GPR analysis).
 
+### ICRU 37 vs ICRU 90 Sensitivity
+
+ICRU Report 90 (2016) changed only the carbon elemental $I$-value (78.0 $\to$ 81.0 eV) and the water compound value (75.0 $\to$ 78.0 eV). All other elemental $I$-values are identical.
+
+| Dataset | MAPE (ICRU 37) | MAPE (ICRU 90) | $\Delta$ |
+|:---|:---:|:---:|:---:|
+| Training (151 compounds) | 2.89% | 3.56% | +0.66% |
+| **Tissues (27 compositions)** | **3.21%** | **3.29%** | **+0.08%** |
+
+The equation is **robust** to the ICRU version choice for tissues (carbon is only ~10% by weight). ICRU 90 slightly reduces the systematic underestimation of soft tissue $I$-values (mean signed error: $-3.57\%$ $\to$ $-3.05\%$), but a residual ~3% bias from condensed-phase binding effects remains regardless of elemental input choice.
+
 ---
 
 ## Reproducing the Results
@@ -300,14 +311,23 @@ python train_model_with_tissues.py
 **Output:** `Figure_LOOCV_With_Tissues.png`, LOOCV results with per-tissue GPR predictions and range errors
 **Note:** The GPR tissue MAPE (1.02%) is inflated by intra-class similarity among soft tissues. The equation's 3.21% on unseen tissues is the more credible external validation.
 
-### 10. Generate Publication Figures
+### 10. ICRU 37 vs 90 Sensitivity Analysis
+
+```bash
+python sensitivity_ICRU37_vs_90.py
+```
+
+**Input:** `train_data_cleaned_NISTupdate.csv`, `test/NIST_ESTAR_I_values.csv`
+**Output:** `Figure_ICRU37_vs_90_Sensitivity.png`, per-compound and per-tissue MAPE comparison with both ICRU versions, signed error analysis for soft tissue bias
+
+### 11. Generate Publication Figures
 
 ```bash
 python plot_equation_parity.py       # Figure 2: Equation parity plot
 python plot_topological_ashby.py     # Figure 3: Topological Ashby map
 ```
 
-### 11. Run Geant4 Batch Simulation
+### 12. Run Geant4 Batch Simulation
 
 ```bash
 python geant4_batch_automator.py
@@ -366,6 +386,7 @@ tqdm
 ├── cross_validate_seltzer_vs_haque.py # Cross-source validation (train Seltzer, test Haque)
 ├── validate_tissues_NIST.py           # Equation validation on 27 NIST tissue compositions
 ├── train_model_with_tissues.py        # GPR LOOCV on 174 compounds (molecular + tissues)
+├── sensitivity_ICRU37_vs_90.py        # ICRU 37 vs 90 sensitivity analysis (C: 78→81 eV)
 ├── geant4_batch_automator.py          # Geant4 macro generation + batch runner
 ├── plot_equation_parity.py            # Figure 2: Equation parity plot
 ├── plot_topological_ashby.py          # Figure 3: Topological Ashby map
