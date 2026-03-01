@@ -1,6 +1,6 @@
-# Physics-Informed Machine Learning for Mean Excitation Energy Prediction and Radiation Shielding Material Discovery
+# Physics-Informed Machine Learning for Mean Excitation Energy Prediction
 
-> **Inverse design of next-generation aerospace shielding composites via a non-local topological correction to the Bragg Additivity Rule.**
+> **A closed-form density correction to the Bragg Additivity Rule for mean excitation energies: implications for proton therapy range calculation.**
 
 ---
 
@@ -11,6 +11,7 @@
 - [How the Equation Was Derived](#how-the-equation-was-derived)
 - [Project Pipeline](#project-pipeline)
 - [Key Results](#key-results)
+- [External Validation on Human Tissues](#external-validation-on-human-tissues)
 - [Reproducing the Results](#reproducing-the-results)
 - [Data Sources](#data-sources)
 - [Dependencies](#dependencies)
@@ -29,7 +30,7 @@ For compounds, $I$ is conventionally estimated using the **Bragg Additivity Rule
 
 $$\ln I_{\text{Bragg}} = \frac{\sum_i w_i \frac{Z_i}{A_i} \ln I_i}{\sum_i w_i \frac{Z_i}{A_i}}$$
 
-This rule ignores **chemical bonding**, **molecular topology**, and **phase-state effects**, producing errors of 3--8% for complex organic compounds and polymers. In precision proton therapy, a 5% error in tissue $I$-value translates to millimeter-scale shifts in the Bragg peak position, risking damage to critical organs. In space radiation shielding, accurate $I$-values are essential for designing lightweight structural composites that minimize crew dose from Galactic Cosmic Rays (GCR) and High-Z/Energy (HZE) particles.
+This rule ignores **chemical bonding**, **molecular topology**, and **phase-state effects**, producing errors of 3--8% for complex organic compounds and polymers. In precision proton therapy, a 1% error in tissue $I$-value translates to ~0.8% range uncertainty (Andreo 2009), corresponding to millimeter-scale shifts in the Bragg peak position at typical treatment depths. Current clinical practice uses 3.5% + 1--3 mm range margins (Paganetti 2012), of which I-value uncertainty is a significant contributor. Improving I-value accuracy for human tissues directly reduces these margins, enabling tighter dose conformity and better sparing of organs at risk.
 
 ---
 
@@ -50,7 +51,7 @@ The equation requires only two inputs: the **chemical formula** (to compute $I_{
 
 **Physical interpretation:** The $(\rho + 0.766)^{1/16}$ correction captures condensed-matter effects on the electronic excitation spectrum that the Bragg Rule ignores. The 1/16 power exponent reflects the weak, logarithmic sensitivity of stopping power to material density --- consistent with the $\ln(1/I)$ dependence in the Bethe formula. For gases ($\rho \approx 0.001$), the correction factor is $\approx 0.983$; for typical organic liquids/solids ($\rho \approx 0.8$--$1.2$), it is $\approx 1.00$--$1.01$; for dense inorganics ($\rho > 5$), it reaches $\approx 1.03$--$1.05$. This matches the known physics: denser materials have stronger electron screening, which systematically increases $I$ above the Bragg estimate. The additive constant 0.766 acts as a regularization term ensuring physically meaningful corrections at low density.
 
-**Robustness:** The 1/16 power law structure was independently discovered twice --- once before and once after correcting data quality issues (density parsing errors and phase label fixes) --- providing strong evidence that it reflects genuine physics rather than overfitting.
+**Robustness:** The 1/16 power law structure was independently discovered three times --- before data quality fixes, after data quality fixes, and after NIST cross-validation corrections --- providing strong evidence that it reflects genuine physics rather than overfitting.
 
 ---
 
@@ -162,11 +163,11 @@ Notably, the algorithm selected **density alone** over the more complex valence 
 
 | Method | MAPE |
 |:---|:---:|
-| Classical Bragg Additivity Rule | 6.04% |
-| Condensed-Matter Equation | **2.80%** |
-| GPR Model (LOOCV) | **2.20%** |
+| Classical Bragg Additivity Rule | 6.03% |
+| Condensed-Matter Equation | **2.84%** |
+| GPR Model (LOOCV) | **2.08%** |
 
-The GPR model reduces error by **3.84 percentage points** over the Bragg Rule. The closed-form equation achieves **2.80% MAPE** --- within 0.6pp of the full GPR --- using only chemical formula and density as inputs.
+The closed-form equation reduces Bragg Rule error by more than half, achieving **2.84% MAPE** using only chemical formula and density as inputs. The full GPR model (6 features) achieves 2.08%.
 
 ### Cross-Source Validation (Train: Seltzer 1982 → Test: Haque 1991)
 
@@ -175,28 +176,41 @@ The model was trained exclusively on Seltzer (1982) data and tested on the compl
 | Method | Haque Test MAPE |
 |:---|:---:|
 | Bragg Additivity Rule | 6.62% |
-| Condensed-Matter Equation | 5.08% |
-| GPR Model | **4.32%** |
+| Condensed-Matter Equation | 5.12% |
+| GPR Model | **4.35%** |
 
-### Material Discovery (Phase 2)
+---
 
-High-throughput screening of **560+** organic compounds from PubChem identified the top shielding candidate:
+## External Validation on Human Tissues
 
-- **2,4-di(nonyl)phenol** (C$_{24}$H$_{42}$O): predicted $I = 60.56$ eV, $\rho = 0.912$ g/cm$^3$
-  - 5.5% lower $I$-value than standard polyethylene (57.4 eV baseline vs. resin-class materials at ~72 eV)
-  - Aromatic ring provides radiation hardening (radical scavenging)
-  - Viable precursor for epoxy/phenolic resin synthesis
+The equation was derived entirely from molecular compounds (Seltzer 1982 + Haque 1991). It was then applied --- **without retraining** --- to 27 NIST/ICRU tissue compositions it had never seen. This is the primary external validation for clinical relevance.
 
-### Geant4 Monte Carlo Validation
+### Equation Performance on Unseen Tissues
 
-Under equal areal density ($5.0$ g/cm$^2$) conditions simulating spacecraft hull shielding:
+| Method | Tissue MAPE |
+|:---|:---:|
+| Bragg Additivity Rule | 6.26% |
+| **Condensed-Matter Equation** | **3.21%** |
 
-| Scenario | AI-CFRP vs. Aluminum | AI-CFRP vs. Commercial CFRP |
-|:---|:---:|:---:|
-| GCR Protons (100k events) | Comparable (~1.3% less) | Marginally better |
-| **HZE Fe-56 ions (1 GeV/n)** | **-6.24% effective dose** | **-0.43% effective dose** |
+The equation halves the Bragg Rule error on tissues, demonstrating that the density correction discovered from molecular data generalizes to multi-element biological mixtures.
 
-The 0.43% improvement over commercial CFRP ($I = 72$ eV) represents the **theoretical global optimum** within the mechanical constraints of 65:35 fiber-to-resin ratio, limited by the logarithmic sensitivity of the Bethe formula and the 65% carbon fiber dilution effect.
+### Per-Tissue Results (Selected)
+
+| Tissue | $I_{\text{ICRU}}$ (eV) | $I_{\text{Equation}}$ (eV) | Error |
+|:---|:---:|:---:|:---:|
+| A-150 Phantom | 65.1 | 64.8 | 0.4% |
+| Adipose Tissue | 63.2 | 62.5 | 1.1% |
+| Bone, Compact | 91.9 | 90.4 | 1.6% |
+| Bone, Cortical | 106.4 | 103.4 | 2.8% |
+| Blood | 75.2 | 72.3 | 3.9% |
+| Brain | 73.3 | 70.6 | 3.7% |
+| Muscle, Skeletal | 75.3 | 72.4 | 3.8% |
+| Soft Tissue (ICRP) | 72.3 | 70.0 | 3.2% |
+| Water, Liquid | 75.0 | 71.5 | 4.7% |
+
+### Proton Range Error Implications
+
+Using $\Delta R / R \approx 0.8 \cdot \Delta I / I$ (Andreo 2009), the equation's 3.21% tissue MAPE translates to approximately **5 mm range uncertainty at 20 cm depth** --- a meaningful improvement over the Bragg Rule's ~10 mm. Further improvement to sub-millimeter accuracy requires additional tissue-specific data (see `train_model_with_tissues.py` for supplementary GPR analysis).
 
 ---
 
@@ -264,17 +278,36 @@ python cluster_and_sample_top50.py
 python cross_validate_seltzer_vs_haque.py
 ```
 
-**Input:** `train_data_cleaned.csv` (split by `Source` column)
+**Input:** `train_data_cleaned_NISTupdate.csv` (split by `Source` column)
 **Output:** `Figure_Cross_Validation_Seltzer_vs_Haque.png` (dual-panel: parity plot + per-compound error bars)
 
-### 8. Generate Publication Figures
+### 8. Validate Equation on NIST Tissue Compositions
+
+```bash
+python validate_tissues_NIST.py
+```
+
+**Input:** `test/NIST_ESTAR_I_values.csv` (27 tissue compositions in `Z=1:0.101866;Z=6:0.100020;...` format)
+**Output:** `Figure_Tissue_Validation.png`, per-tissue I-value predictions and range error analysis
+
+### 9. GPR with Tissue Training (Supplementary)
+
+```bash
+python train_model_with_tissues.py
+```
+
+**Input:** `train_data_cleaned_NISTupdate.csv` + `test/NIST_ESTAR_I_values.csv` (174 combined compounds)
+**Output:** `Figure_LOOCV_With_Tissues.png`, LOOCV results with per-tissue GPR predictions and range errors
+**Note:** The GPR tissue MAPE (1.02%) is inflated by intra-class similarity among soft tissues. The equation's 3.21% on unseen tissues is the more credible external validation.
+
+### 10. Generate Publication Figures
 
 ```bash
 python plot_equation_parity.py       # Figure 2: Equation parity plot
 python plot_topological_ashby.py     # Figure 3: Topological Ashby map
 ```
 
-### 9. Run Geant4 Batch Simulation
+### 11. Run Geant4 Batch Simulation
 
 ```bash
 python geant4_batch_automator.py
@@ -289,7 +322,8 @@ python geant4_batch_automator.py
 | Source | Description | Usage |
 |:---|:---|:---|
 | **ICRU Report 37** | Stopping powers for protons and alpha particles | $I$-values for standard compounds and tissues |
-| **NIST ESTAR** | Electron stopping power database | Elemental $I$-values and select compounds |
+| **ICRU Reports 44, 46** | Tissue compositions and stopping powers | Tissue $I$-value reference data |
+| **NIST ESTAR** | Electron stopping power database | Elemental $I$-values, compounds, and 27 tissue compositions for external validation |
 | **Seltzer & Berger (1982)** | Collision stopping power evaluation | Primary source for 130+ compounds (validated against NIST ESTAR; nearly identical to ICRU values) |
 | **Haque & Nokjoo (1991)** | Stopping power for alpha particles in organics | Gas/liquid phase pairs for phase-effect study |
 | **PubChem REST API** | Molecular formula + density | High-throughput screening candidates |
@@ -330,6 +364,8 @@ tqdm
 ├── run_overnight_scrapper_filterHCratio1.9.py # Filtered scraper (H/C > 1.9)
 ├── cluster_and_sample_top50.py        # Topological clustering + stratified sampling
 ├── cross_validate_seltzer_vs_haque.py # Cross-source validation (train Seltzer, test Haque)
+├── validate_tissues_NIST.py           # Equation validation on 27 NIST tissue compositions
+├── train_model_with_tissues.py        # GPR LOOCV on 174 compounds (molecular + tissues)
 ├── geant4_batch_automator.py          # Geant4 macro generation + batch runner
 ├── plot_equation_parity.py            # Figure 2: Equation parity plot
 ├── plot_topological_ashby.py          # Figure 3: Topological Ashby map
@@ -341,8 +377,9 @@ tqdm
 ├── PubChem_Night_Dataset_Optimized.csv # Scraped PubChem candidates
 ├── Phase2_Inference_Results.csv       # Full inference results
 ├── Geant4_Batch_Targets_Top50.csv     # Selected Geant4 simulation targets
+├── plan/                              # Submission roadmaps and review simulations
 ├── python_old/                        # Deprecated earlier iterations
-├── test/NIST_ESTAR_I_values.csv        # NIST ESTAR reference data (278 materials)
+├── test/NIST_ESTAR_I_values.csv        # NIST ESTAR reference data (278 materials, incl. 27 tissues)
 └── test/                              # DFT search results and notes
 ```
 
@@ -353,10 +390,14 @@ tqdm
 1. Seltzer, S.M. & Berger, M.J. (1982). *Evaluation of the collision stopping power of elements and compounds for electrons and positrons.* NBSIR 82-2550.
 2. Haque, A.K.F. & Nokjoo, M.R. (1991). *Stopping power for alpha particles in organic liquids and vapours.*
 3. ICRU Report 37 (1984). *Stopping Powers for Electrons and Positrons.*
-4. Powers, D. (1980). *Influence of molecular structure on stopping power of chemical species for He+ ions.*
-5. Thwaites, D.I. (1983). *Bragg's Rule of Stopping Power Additivity: A Compilation and Summary of Results.*
-6. Thwaites, D.I. (1987). *Review of stopping powers in organic materials.*
+4. ICRU Report 90 (2014). *Key Data for Ionizing-Radiation Dosimetry.*
+5. Powers, D. (1980). *Influence of molecular structure on stopping power of chemical species for He+ ions.*
+6. Thwaites, D.I. (1983). *Bragg's Rule of Stopping Power Additivity: A Compilation and Summary of Results.*
+7. Thwaites, D.I. (1987). *Review of stopping powers in organic materials.*
+8. Andreo, P. (2009). *On the clinical spatial resolution achievable with protons and heavier charged particle radiotherapy beams.* Phys. Med. Biol. 54, N205.
+9. Paganetti, H. (2012). *Range uncertainties in proton therapy and the role of Monte Carlo simulations.* Phys. Med. Biol. 57, R99.
+10. Kamakura, S. et al. (2006). *Mean excitation energies for the stopping power of atoms and molecules evaluated from oscillator-strength spectra.* J. Appl. Phys. 100, 064905.
 
 ---
 
-*This project is part of ongoing PhD research in laser-plasma and nuclear physics, targeting Tier 1 journal publication (Nature Communications, Science Advances, npj Computational Materials).*
+*This project is part of ongoing PhD research in laser-plasma and nuclear physics, targeting publication in Physics in Medicine & Biology (PMB).*

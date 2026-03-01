@@ -148,9 +148,9 @@ Rate limit ~5 req/sec. Optimized scraper uses `requests.Session` with retry logi
 **Cross-source validation (2026-02-28, NIST-corrected data):** Train on Seltzer (133 compounds) → predict Haque (16 held-out compounds): Bragg MAPE 6.62%, Topological Equation MAPE 5.12%, GPR MAPE 4.35%.
 
 **Tissue validation — Phase 0 GO (2026-03-01):**
-- Equation-only on 27 NIST tissues (`validate_tissues_NIST.py`): Bragg MAPE 6.26%, **Equation MAPE 3.21%** → GO for PMB (< 4% threshold).
-- GPR LOOCV on 174 combined compounds (`train_model_with_tissues.py`): **Tissue MAPE 1.02%** (exceptional, < 2% threshold). Soft tissues: Blood 0.3%, Brain 0.1%, Muscle 0.3%, Soft Tissue 0.0%. Proton range error at 20cm depth: GPR avg ~0.35mm vs Equation avg ~5.4mm.
-- Two-story structure: Story A (equation generalizes to unseen tissues at 3.21%), Story B (GPR achieves 1.02% when tissues included in training).
+- **Primary result (equation on unseen tissues):** `validate_tissues_NIST.py` applies the equation to 27 NIST tissue compositions the model never saw during training. Bragg MAPE 6.26%, **Equation MAPE 3.21%** → GO for PMB (< 4% threshold). This is the genuine generalization proof.
+- **Supplementary result (GPR LOOCV with tissues):** `train_model_with_tissues.py` trains GPR on 174 combined compounds (161 molecular + 28 tissue). Tissue MAPE 1.02%. **Caveat:** This result is inflated because soft tissues cluster tightly in feature space (density ~1.0, I ~72-76 eV, H/C/N/O-dominated). LOOCV leaves one tissue out but keeps ~10 near-identical tissues in training — the GPR trivially interpolates. A naive baseline of predicting I=74 eV for all soft tissues would achieve ~2% MAPE. The only informative outlier is C-552 (fluorine-heavy, 5.6% error).
+- **Paper structure:** Lead with the equation's 3.21% as the primary external validation. Demote GPR+tissue to supplementary "if tissue data is available, GPR further tightens predictions." If GPR tissue story is kept, needs group-LOOCV (leave out ALL soft tissues, predict from molecular-only) to be credible.
 
 **PMB red team review:** Full simulated review with 3 reviewer archetypes and 5-phase action plan in `plan/PMB_Review_Simulation_and_ToDo.md`. 23 specific concerns mapped to action items. Phase 0 (tissue validation) completed → proceed to Phase 1 (statistical rigor).
 
