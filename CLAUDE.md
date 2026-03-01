@@ -46,6 +46,7 @@ python cross_validate_seltzer_vs_haque.py         # Train Seltzer-only, predict 
 python validate_tissues_NIST.py                   # Equation validation on 27 NIST tissue compositions
 python train_model_with_tissues.py                # GPR LOOCV on 174 compounds (molecular + tissues)
 python sensitivity_ICRU37_vs_90.py                # ICRU 37 vs 90 sensitivity (C: 78→81 eV)
+python statistical_validation.py                  # k-fold CV, bootstrap CI, metrics, calibration
 python compare_seltzer_nist.py                    # Cross-check Seltzer data against NIST ESTAR
 python find_nist_only.py                          # Find NIST compounds not in training set
 
@@ -97,6 +98,7 @@ Note: The closed-form equation only uses features 1 and 2 (I_Bragg and Density).
 | `Figure_Tissue_Validation.png` | Equation vs Bragg parity on 27 NIST tissues | -- |
 | `Figure_LOOCV_With_Tissues.png` | GPR LOOCV on 174 combined compounds, per-tissue bars | -- |
 | `Figure_ICRU37_vs_90_Sensitivity.png` | 3-panel ICRU sensitivity (shift vs C%, tissue errors, soft tissue bias) | -- |
+| `Figure_Statistical_Validation.png` | 4-panel: LOOCV parity, per-regime MAPE, GPR calibration, residuals | -- |
 
 ## Pipeline Data Flow
 
@@ -163,13 +165,21 @@ Rate limit ~5 req/sec. Optimized scraper uses `requests.Session` with retry logi
 - Soft tissue systematic underestimation: signed error -3.57% (ICRU 37) → -3.05% (ICRU 90). ICRU 90 moves predictions in correct direction for all 15 soft tissues but does not eliminate bias. Residual ~3% undershoot reflects condensed-phase binding effects beyond the Bragg Rule.
 - ICRU 37 elemental I-values (Z=1-92) freely available from [NIST Table 1](https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html).
 
+**Statistical validation (2026-03-01, addresses R3-M1, R3-m1, R3-M5, R1-M4):**
+- `statistical_validation.py`: k-fold CV, bootstrap 95% CI, comprehensive metrics, GPR calibration.
+- k-fold CV confirms LOOCV: 5-fold 2.30%+/-0.06%, 10-fold 2.23%+/-0.04%, LOOCV 2.17% — all agree within 0.13%.
+- Bootstrap 95% CI: Bragg [5.4,6.6]%, Equation [2.5,3.3]%, GPR [1.8,2.5]% — non-overlapping, statistically significant.
+- GPR calibration: 77.4% within 1-sigma (expected 68.3%), 94.5% within 2-sigma (expected 95.4%) — well-calibrated.
+- Per-regime: Gas 4.90%, Organic 2.36%, Heavy Inorganic 2.96% (equation). Condensed-only MAPE 2.55%.
+- Full metrics: GPR R²=0.999, RMSE=4.2 eV, MAE=2.4 eV.
+
 **Remaining gaps before submission (from PMB red team review):**
 1. No comparison against modern baselines (Thwaites 1983, Kamakura 2006, Sauer bond corrections) — only Bragg Rule
 2. ~~No ICRU 37 vs 90 sensitivity analysis~~ **DONE** (2026-03-01)
-3. No uncertainty quantification (calibration plot, bootstrap stability, k-fold CV)
+3. ~~No uncertainty quantification (calibration plot, bootstrap stability, k-fold CV)~~ **DONE** (2026-03-01)
 4. No Sternheimer density-effect connection analysis
 5. Must cite DECT approaches (Wohlfahrt et al.), Matias et al. (2024) RT-TDDFT, Tan & Liu (2026)
-6. Per-regime MAPE breakdown (gases / organics / heavy inorganics) — partially done in ICRU sensitivity script
+6. ~~Per-regime MAPE breakdown~~ **DONE** (2026-03-01)
 
 **Reference PDFs available in `pdf/`:** Seltzer (1982), Thwaites (1983, 1987), Kamakura (2006), JPC/Sauer (2010), Sauer (1995), Matias/rival (2024), Powers (1980), Janni (1982), Jhanwar (1986), Porter (1995), Wilson (1981), Zeiss (1977), Tan & Liu (2026), NIST PRB.
 

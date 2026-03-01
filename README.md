@@ -159,15 +159,26 @@ Notably, the algorithm selected **density alone** over the more complex valence 
 
 ## Key Results
 
-### Model Performance (LOOCV over 161 compounds)
+### Model Performance (LOOCV over 146 compounds)
 
-| Method | MAPE |
-|:---|:---:|
-| Classical Bragg Additivity Rule | 6.03% |
-| Condensed-Matter Equation | **2.84%** |
-| GPR Model (LOOCV) | **2.08%** |
+| Method | MAPE | 95% CI | RMSE (eV) | MAE (eV) | $R^2$ |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| Classical Bragg Additivity Rule | 6.03% | [5.4, 6.6]% | 20.14 | 10.32 | 0.981 |
+| Condensed-Matter Equation | **2.84%** | [2.5, 3.3]% | 6.58 | 3.58 | 0.998 |
+| GPR Model (LOOCV) | **2.17%** | [1.8, 2.5]% | 4.20 | 2.37 | 0.999 |
 
-The closed-form equation reduces Bragg Rule error by more than half, achieving **2.84% MAPE** using only chemical formula and density as inputs. The full GPR model (6 features) achieves 2.08%.
+The closed-form equation reduces Bragg Rule error by more than half, achieving **2.84% MAPE** using only chemical formula and density as inputs. The full GPR model (6 features) achieves 2.17%. All 95% confidence intervals are non-overlapping (bootstrap, $n=2000$), confirming statistical significance.
+
+**k-fold cross-validation** confirms LOOCV is not overoptimistic: 5-fold MAPE = 2.30% $\pm$ 0.06%, 10-fold MAPE = 2.23% $\pm$ 0.04%, all within 0.13% of the LOOCV result.
+
+### Per-Regime MAPE Breakdown
+
+| Regime | $N$ | Bragg | Equation | GPR |
+|:---|:---:|:---:|:---:|:---:|
+| Gas ($\rho < 0.01$) | 18 | 5.72% | 4.90% | 4.33% |
+| Organic/Light ($0.01 \leq \rho \leq 2$) | 88 | 4.22% | 2.36% | 2.03% |
+| Heavy Inorganic ($\rho > 2$) | 40 | 10.16% | 2.96% | 1.49% |
+| Condensed-phase only | 128 | 6.07% | 2.55% | 1.86% |
 
 ### Cross-Source Validation (Train: Seltzer 1982 → Test: Haque 1991)
 
@@ -311,7 +322,16 @@ python train_model_with_tissues.py
 **Output:** `Figure_LOOCV_With_Tissues.png`, LOOCV results with per-tissue GPR predictions and range errors
 **Note:** The GPR tissue MAPE (1.02%) is inflated by intra-class similarity among soft tissues. The equation's 3.21% on unseen tissues is the more credible external validation.
 
-### 10. ICRU 37 vs 90 Sensitivity Analysis
+### 10. Statistical Validation (k-Fold CV, Bootstrap CI, Metrics)
+
+```bash
+python statistical_validation.py
+```
+
+**Input:** `train_data_cleaned_NISTupdate.csv`
+**Output:** `Figure_Statistical_Validation.png`, k-fold CV results, bootstrap 95% CI, per-regime MAPE, GPR calibration analysis
+
+### 11. ICRU 37 vs 90 Sensitivity Analysis
 
 ```bash
 python sensitivity_ICRU37_vs_90.py
@@ -320,14 +340,14 @@ python sensitivity_ICRU37_vs_90.py
 **Input:** `train_data_cleaned_NISTupdate.csv`, `test/NIST_ESTAR_I_values.csv`
 **Output:** `Figure_ICRU37_vs_90_Sensitivity.png`, per-compound and per-tissue MAPE comparison with both ICRU versions, signed error analysis for soft tissue bias
 
-### 11. Generate Publication Figures
+### 12. Generate Publication Figures
 
 ```bash
 python plot_equation_parity.py       # Figure 2: Equation parity plot
 python plot_topological_ashby.py     # Figure 3: Topological Ashby map
 ```
 
-### 12. Run Geant4 Batch Simulation
+### 13. Run Geant4 Batch Simulation
 
 ```bash
 python geant4_batch_automator.py
@@ -387,6 +407,7 @@ tqdm
 ├── validate_tissues_NIST.py           # Equation validation on 27 NIST tissue compositions
 ├── train_model_with_tissues.py        # GPR LOOCV on 174 compounds (molecular + tissues)
 ├── sensitivity_ICRU37_vs_90.py        # ICRU 37 vs 90 sensitivity analysis (C: 78→81 eV)
+├── statistical_validation.py          # k-fold CV, bootstrap CI, metrics, GPR calibration
 ├── geant4_batch_automator.py          # Geant4 macro generation + batch runner
 ├── plot_equation_parity.py            # Figure 2: Equation parity plot
 ├── plot_topological_ashby.py          # Figure 3: Topological Ashby map
