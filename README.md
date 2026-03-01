@@ -51,7 +51,7 @@ The equation requires only two inputs: the **chemical formula** (to compute $I_{
 
 **Physical interpretation:** The $(\rho + 0.766)^{1/16}$ correction captures condensed-matter effects on the electronic excitation spectrum that the Bragg Rule ignores. The 1/16 power exponent reflects the weak, logarithmic sensitivity of stopping power to material density --- consistent with the $\ln(1/I)$ dependence in the Bethe formula. For gases ($\rho \approx 0.001$), the correction factor is $\approx 0.983$; for typical organic liquids/solids ($\rho \approx 0.8$--$1.2$), it is $\approx 1.00$--$1.01$; for dense inorganics ($\rho > 5$), it reaches $\approx 1.03$--$1.05$. This matches the known physics: denser materials have stronger electron screening, which systematically increases $I$ above the Bragg estimate. The additive constant 0.766 acts as a regularization term ensuring physically meaningful corrections at low density.
 
-**Robustness:** The 1/16 power law structure was independently discovered three times --- before data quality fixes, after data quality fixes, and after NIST cross-validation corrections --- providing strong evidence that it reflects genuine physics rather than overfitting.
+**Robustness:** The 1/16 power law structure was independently discovered three times --- before data quality fixes, after data quality fixes, and after NIST cross-validation corrections --- providing strong evidence that it reflects genuine physics rather than overfitting. Bootstrap stability analysis (1,000 random 80% subsamples) confirms both constants lie within the 95% CI: $c = 0.695 \pm 0.053$ (gplearn's 0.766 within range) and $1/n = 0.0655 \pm 0.0018$ (gplearn's $1/16 = 0.0625$ within range). Furthermore, symbolic regression independently rediscovered the $(\rho + c)^{1/16}$ functional form in 67% of bootstrap runs.
 
 ---
 
@@ -170,6 +170,8 @@ Notably, the algorithm selected **density alone** over the more complex valence 
 The closed-form equation reduces Bragg Rule error by more than half, achieving **2.84% MAPE** using only chemical formula and density as inputs. The full GPR model (6 features) achieves 2.17%. All 95% confidence intervals are non-overlapping (bootstrap, $n=2000$), confirming statistical significance.
 
 **k-fold cross-validation** confirms LOOCV is not overoptimistic: 5-fold MAPE = 2.30% $\pm$ 0.06%, 10-fold MAPE = 2.23% $\pm$ 0.04%, all within 0.13% of the LOOCV result.
+
+**Bootstrap equation stability:** Parametric bootstrap (1,000 $\times$ 80% subsamples) yields $c = 0.695 \pm 0.053$ and $1/n = 0.0655 \pm 0.0018$, with gplearn's discovered constants ($c = 0.766$, $1/n = 1/16$) both within the 95% CI. Symbolic regression on 30 independent bootstrap samples rediscovered the $(\rho + c)^{1/16}$ structure in 20/30 runs (67%), confirming the equation is a stable attractor of the data rather than a lucky fit.
 
 ### Per-Regime MAPE Breakdown
 
@@ -331,7 +333,16 @@ python statistical_validation.py
 **Input:** `train_data_cleaned_NISTupdate.csv`
 **Output:** `Figure_Statistical_Validation.png`, k-fold CV results, bootstrap 95% CI, per-regime MAPE, GPR calibration analysis
 
-### 11. ICRU 37 vs 90 Sensitivity Analysis
+### 11. Bootstrap Equation Stability Analysis
+
+```bash
+python bootstrap_equation_stability.py
+```
+
+**Input:** `train_data_cleaned_NISTupdate.csv`
+**Output:** `Figure_Bootstrap_Equation_Stability.png`, parametric bootstrap distributions of equation constants ($c$, $1/n$), symbolic regression recovery rate across 30 independent bootstrap samples
+
+### 12. ICRU 37 vs 90 Sensitivity Analysis
 
 ```bash
 python sensitivity_ICRU37_vs_90.py
@@ -340,14 +351,14 @@ python sensitivity_ICRU37_vs_90.py
 **Input:** `train_data_cleaned_NISTupdate.csv`, `test/NIST_ESTAR_I_values.csv`
 **Output:** `Figure_ICRU37_vs_90_Sensitivity.png`, per-compound and per-tissue MAPE comparison with both ICRU versions, signed error analysis for soft tissue bias
 
-### 12. Generate Publication Figures
+### 13. Generate Publication Figures
 
 ```bash
 python plot_equation_parity.py       # Figure 2: Equation parity plot
 python plot_topological_ashby.py     # Figure 3: Topological Ashby map
 ```
 
-### 13. Run Geant4 Batch Simulation
+### 14. Run Geant4 Batch Simulation
 
 ```bash
 python geant4_batch_automator.py
@@ -408,6 +419,7 @@ tqdm
 ├── train_model_with_tissues.py        # GPR LOOCV on 174 compounds (molecular + tissues)
 ├── sensitivity_ICRU37_vs_90.py        # ICRU 37 vs 90 sensitivity analysis (C: 78→81 eV)
 ├── statistical_validation.py          # k-fold CV, bootstrap CI, metrics, GPR calibration
+├── bootstrap_equation_stability.py   # Parametric + symbolic bootstrap stability analysis
 ├── geant4_batch_automator.py          # Geant4 macro generation + batch runner
 ├── plot_equation_parity.py            # Figure 2: Equation parity plot
 ├── plot_topological_ashby.py          # Figure 3: Topological Ashby map

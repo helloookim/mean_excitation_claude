@@ -173,6 +173,13 @@ Rate limit ~5 req/sec. Optimized scraper uses `requests.Session` with retry logi
 - Per-regime: Gas 4.90%, Organic 2.36%, Heavy Inorganic 2.96% (equation). Condensed-only MAPE 2.55%.
 - Full metrics: GPR R²=0.999, RMSE=4.2 eV, MAE=2.4 eV.
 
+**Bootstrap equation stability (2026-03-01, addresses R3-M2):**
+- `bootstrap_equation_stability.py`: Parametric bootstrap (1000 x 80% subsamples) + symbolic regression bootstrap (30 subsamples).
+- Constant c: 0.695 +/- 0.053, 95% CI [0.603, 0.809] — gplearn's 0.766 within CI.
+- Exponent 1/n: 0.0655 +/- 0.0018, 95% CI [0.0625, 0.0694] — gplearn's 1/16 = 0.0625 within CI.
+- Symbolic regression: 20/30 runs (67%) independently rediscovered sqrt(sqrt(sqrt(sqrt(density + c)))) = (rho+c)^(1/16). All density-only equations achieve MAPE ~2.84-2.92%.
+- **Verdict: STABLE.** The equation structure is genuine physics, not a lucky fit.
+
 **Remaining gaps before submission (from PMB red team review):**
 1. No comparison against modern baselines (Thwaites 1983, Kamakura 2006, Sauer bond corrections) — only Bragg Rule
 2. ~~No ICRU 37 vs 90 sensitivity analysis~~ **DONE** (2026-03-01)
@@ -180,6 +187,7 @@ Rate limit ~5 req/sec. Optimized scraper uses `requests.Session` with retry logi
 4. No Sternheimer density-effect connection analysis
 5. Must cite DECT approaches (Wohlfahrt et al.), Matias et al. (2024) RT-TDDFT, Tan & Liu (2026)
 6. ~~Per-regime MAPE breakdown~~ **DONE** (2026-03-01)
+7. ~~Bootstrap stability of equation~~ **DONE** (2026-03-01)
 
 **Reference PDFs available in `pdf/`:** Seltzer (1982), Thwaites (1983, 1987), Kamakura (2006), JPC/Sauer (2010), Sauer (1995), Matias/rival (2024), Powers (1980), Janni (1982), Jhanwar (1986), Porter (1995), Wilson (1981), Zeiss (1977), Tan & Liu (2026), NIST PRB.
 
